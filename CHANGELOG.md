@@ -1,5 +1,29 @@
 # Changelog
 
+## Beta 0.1.1
+
+_Truer brushes and your own canvas color, 2026-12-05_
+
+### New
+- Choose the infinite canvas color, including a custom color. In infinite canvas view, open the notebook menu (the three dots), tap Canvas, and pick a color under Color.
+- Make the canvas dots or grid fainter or stronger. In the same Canvas menu, drag Opacity under Pattern.
+- Show all your favorite brushes in a bar under the toolbar, one tap each. Tap the star in the pen or highlighter options, and star brushes in the brush library to add them. Hold and drag a brush to reorder it.
+- Join Notevine Community on Discord from Settings, Help and about.
+
+### Improved
+- Pressure now works across normal handwriting. Light writing is thinner and firm writing is fuller on the fountain pen, ballpoint, natural pen, felt tip, brush pen and calligraphy pens.
+- Calligraphy pens hold the nib like a real pen: downstrokes are thick and upstrokes are hairlines, with crisp nib corners.
+- The notebook menu has Canvas and Arrange as two entries.
+- Round nib, Round marker and Dip pen are removed because other brushes drew the same. Copies you changed or starred stay.
+- Reduced the work needed to draw the infinite canvas dot grid on Android 13 and later.
+- Hold and drag a brush to reorder it in any brush library category except Recent.
+- Automatic live ink starts in Fastest on tablets with a Snapdragon 720G or newer Adreno graphics chip, such as the 2022 Galaxy Tab S6 Lite.
+- If Automatic live ink changed to Compatible on your tablet, Notevine tries Fastest again after each update.
+
+### Fixed
+- Inserted pictures sharpen with the page under them and keep more detail when you zoom in.
+- The S Pen side button works on Samsung tablets that report it in an older way.
+
 ## Beta 0.1.0
 
 This is the first public beta of Notevine, a handwriting app for Android tablets. Your notebooks stay on your tablet, and you don't need an account.

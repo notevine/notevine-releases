@@ -1,36 +1,73 @@
 {
-  "schema": 1,
-  "releasesPage": "https://github.com/notevine/notevine-releases/releases",
-  "releases": [
-    {
-      "versionCode": 374,
-      "versionName": "beta 0.1.0",
-      "date": "2026-12-04",
-      "title": "Welcome to the public beta",
-      "public": true,
-      "new": [
-        "Read a notebook as pages, or spread every page out on an infinite canvas. Switch at any time.",
-        "Write with pens, pencils, highlighters and paint brushes, and hold at the end of a stroke to make a shape.",
-        "Import your notebooks from Goodnotes, Notability, Notewise, Samsung Notes or OneNote, or write on PDFs.",
-        "Record a lecture while you write, then tap any word to hear what was said at that moment.",
-        "Use the calculator, equation library, Canvas LMS and AI sidebar beside your notes.",
-        "Open Help for picture guides and short tours you can try in a sample notebook."
-      ],
-      "improved": [
-        "Update checks, support links, and feedback forms use the Notevine GitHub organization.",
-        "Help has refreshed screenshots for notebook views, layers, brushes, Audio Recall, and more."
-      ],
-      "packageName": "app.notevine",
-      "minSdk": 31,
-      "notesUrl": "https://github.com/notevine/notevine-releases/releases/tag/v0.1.0",
-      "apk": {
-        "url": "https://github.com/notevine/notevine-releases/releases/download/v0.1.0/Notevine-beta-0.1.0.apk",
-        "sha256": "bbc60da09ea5817614d117238ea72c346b19dcae192a91b7b7d93d7bdf1617ce",
-        "size": 25993179,
-        "abis": [
-          "arm64-v8a"
-        ]
-      }
-    }
-  ]
+    "schema":  1,
+    "releasesPage":  "https://github.com/notevine/notevine-releases/releases",
+    "releases":  [
+                     {
+                         "versionCode":  382,
+                         "versionName":  "beta 0.1.1",
+                         "packageName":  "app.notevine",
+                         "date":  "2026-12-05",
+                         "title":  "Truer brushes and your own canvas color",
+                         "new":  [
+                                     "Choose the infinite canvas color, including a custom color. In infinite canvas view, open the notebook menu (the three dots), tap Canvas, and pick a color under Color.",
+                                     "Make the canvas dots or grid fainter or stronger. In the same Canvas menu, drag Opacity under Pattern.",
+                                     "Show all your favorite brushes in a bar under the toolbar, one tap each. Tap the star in the pen or highlighter options, and star brushes in the brush library to add them. Hold and drag a brush to reorder it.",
+                                     "Join Notevine Community on Discord from Settings, Help and about."
+                                 ],
+                         "improved":  [
+                                          "Pressure now works across normal handwriting. Light writing is thinner and firm writing is fuller on the fountain pen, ballpoint, natural pen, felt tip, brush pen and calligraphy pens.",
+                                          "Calligraphy pens hold the nib like a real pen: downstrokes are thick and upstrokes are hairlines, with crisp nib corners.",
+                                          "The notebook menu has Canvas and Arrange as two entries.",
+                                          "Round nib, Round marker and Dip pen are removed because other brushes drew the same. Copies you changed or starred stay.",
+                                          "Reduced the work needed to draw the infinite canvas dot grid on Android 13 and later.",
+                                          "Hold and drag a brush to reorder it in any brush library category except Recent.",
+                                          "Automatic live ink starts in Fastest on tablets with a Snapdragon 720G or newer Adreno graphics chip, such as the 2022 Galaxy Tab S6 Lite.",
+                                          "If Automatic live ink changed to Compatible on your tablet, Notevine tries Fastest again after each update."
+                                      ],
+                         "fixed":  [
+                                       "Inserted pictures sharpen with the page under them and keep more detail when you zoom in.",
+                                       "The S Pen side button works on Samsung tablets that report it in an older way."
+                                   ],
+                         "minSdk":  31,
+                         "notesUrl":  "https://github.com/notevine/notevine-releases/releases/tag/v0.1.1",
+                         "apk":  {
+                                     "url":  "https://github.com/notevine/notevine-releases/releases/download/v0.1.1/Notevine-0.1.1.apk",
+                                     "sha256":  "81d71fe1d41451febf7ea508a08fa017e0663cd1da25220627986d314bfd433c",
+                                     "size":  26021851,
+                                     "abis":  [
+                                                  "arm64-v8a"
+                                              ]
+                                 }
+                     },
+                     {
+                         "versionCode":  374,
+                         "versionName":  "beta 0.1.0",
+                         "date":  "2026-12-04",
+                         "title":  "Welcome to the public beta",
+                         "public":  true,
+                         "new":  [
+                                     "Read a notebook as pages, or spread every page out on an infinite canvas. Switch at any time.",
+                                     "Write with pens, pencils, highlighters and paint brushes, and hold at the end of a stroke to make a shape.",
+                                     "Import your notebooks from Goodnotes, Notability, Notewise, Samsung Notes or OneNote, or write on PDFs.",
+                                     "Record a lecture while you write, then tap any word to hear what was said at that moment.",
+                                     "Use the calculator, equation library, Canvas LMS and AI sidebar beside your notes.",
+                                     "Open Help for picture guides and short tours you can try in a sample notebook."
+                                 ],
+                         "improved":  [
+                                          "Update checks, support links, and feedback forms use the Notevine GitHub organization.",
+                                          "Help has refreshed screenshots for notebook views, layers, brushes, Audio Recall, and more."
+                                      ],
+                         "packageName":  "app.notevine",
+                         "minSdk":  31,
+                         "notesUrl":  "https://github.com/notevine/notevine-releases/releases/tag/v0.1.0",
+                         "apk":  {
+                                     "url":  "https://github.com/notevine/notevine-releases/releases/download/v0.1.0/Notevine-beta-0.1.0.apk",
+                                     "sha256":  "bbc60da09ea5817614d117238ea72c346b19dcae192a91b7b7d93d7bdf1617ce",
+                                     "size":  25993179,
+                                     "abis":  [
+                                                  "arm64-v8a"
+                                              ]
+                                 }
+                     }
+                 ]
 }
