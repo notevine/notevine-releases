@@ -31,7 +31,7 @@
                          "minSdk":  31,
                          "notesUrl":  "https://github.com/notevine/notevine-releases/releases/tag/v0.1.1",
                          "apk":  {
-                                     "url":  "https://github.com/notevine/notevine-releases/releases/download/v0.1.1/Notevine-0.1.1.apk",
+                                     "url":  "https://github.com/notevine/notevine-releases/releases/download/v0.1.1/Notevine-beta-0.1.1.apk",
                                      "sha256":  "81d71fe1d41451febf7ea508a08fa017e0663cd1da25220627986d314bfd433c",
                                      "size":  26021851,
                                      "abis":  [
