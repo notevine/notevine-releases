@@ -3,6 +3,66 @@
     "releasesPage":  "https://github.com/notevine/notevine-releases/releases",
     "releases":  [
                      {
+                         "versionCode":  394,
+                         "versionName":  "beta 0.2.0",
+                         "packageName":  "app.notevine",
+                         "date":  "2026-12-08",
+                         "title":  "Faster notes, Focus mode, and a calmer toolbar",
+                         "new":  [
+                                     "Simple layout (new default) keeps everyday tools one tap away and moves occasional tools into Insert. Switch to Advanced or customize either preset anytime.",
+                                     "Focus mode: tap the eye at the top right to hide side and bottom toolbars while keeping the main toolbar. Focus applies across notebooks and shows a page range pill.",
+                                     "Open the same notebook in both panes of split view. Edits appear in both panes at once.",
+                                     "True behind-ink highlighters: text and writing stay crisp under highlighters on light pages, PDFs, and pictures.",
+                                     "New color picker with Grid, Spectrum, Saved tabs, and an eyedropper to sample colors from the page.",
+                                     "Movable favorite brushes bar: drag it by its grip to float anywhere or snap it to any edge, and tap a brush\u0027s star to remove it.",
+                                     "Continue card on Home opens your last notebook in one tap.",
+                                     "One-tap New page button under the last page in vertical Pages view, and Add page can insert first or last.",
+                                     "Set the opacity of ruled lines, grids, and dots in Page setup.",
+                                     "Import PDFs and files up to 5,000 pages, and add or remove rows and columns on existing tables from the selection menu.",
+                                     "Interactive What\u0027s new spotlight after updates, version history grouped by release series, and a one-minute highlights tour.",
+                                     "Anonymous install and weekly active user counts (no notes, names, or device details). Turn off anytime in Settings \u003e Count me in user totals."
+                                 ],
+                         "improved":  [
+                                          "Notebooks open directly onto your last page and fade into the live canvas with no blank wait.",
+                                          "Lower writing latency and smoother scrolling and zooming across tablets, including 60 Hz and Exynos devices such as Galaxy Tab S6 Lite and S9 FE.",
+                                          "Pens smooth slightly by default, and higher smoothing stays fluid while writing.",
+                                          "Large PDF imports save about twice as fast, and pages sharpen smoothly as you zoom in.",
+                                          "Compact Page setup brings paper size, color, custom picker, pattern, and opacity together with a clean page-count scope.",
+                                          "Switching between light and dark themes fades smoothly without flashes or layout resizing.",
+                                          "Dashed and dotted pens keep their stroke style in shapes, connectors, and hold-to-shape, with a dot indicator on Ink options.",
+                                          "Pages scroll clear of toolbars so you can write near every edge; tap the page count to jump to any page.",
+                                          "Hold a color swatch to reorder or delete colors, and dark swatches show a thin ring on dark toolbars.",
+                                          "Tool names are off by default (press and hold a button to peek, or enable hover names in Settings); press and hold a tool in Insert for its options.",
+                                          "Clear Page and Clear Whole Note live in the eraser options; hide or show the Layers rail from the notebook menu or Settings.",
+                                          "The Pages scrollbar stays on the left in right-handed mode and moves to the right in left-handed mode, shifting the Layers rail only when they share an edge.",
+                                          "Refreshed Help screenshots with Simple vs Advanced, Focus mode, and handedness comparisons, plus a shorter onboarding flow."
+                                      ],
+                         "fixed":  [
+                                       "The S Pen side button works reliably on older Samsung tablets such as the Galaxy Tab S6 Lite.",
+                                       "Partial erase removes the exact smoothed stroke you see, and changing pens keeps your selected brush preset.",
+                                       "Paper color Custom picker opens cleanly over Page setup and preserves your draft.",
+                                       "Opening the Clear menu in eraser options no longer closes the app.",
+                                       "Folder restores handle unreadable or colliding files without dropping notebooks and resume cleanly if interrupted.",
+                                       "Zooming out no longer flashes pages or shifts colors, and top-corner popups stay anchored when moving the main toolbar to a side.",
+                                       "Selection toolbars stay clear of other toolbars, hide while resizing or rotating, and show unclipped Flip labels."
+                                   ],
+                         "removed":  [
+                                         "Chained multi-tour walkthroughs in onboarding; onboarding now offers one short highlights tour, and individual tours remain in Help.",
+                                         "Long per-page number lists in Page setup\u0027s apply scope, replaced by a compact page count.",
+                                         "Automatic hover tool-name pills by default (press and hold a tool to peek, or turn on Show tool names in Settings)."
+                                     ],
+                         "minSdk":  31,
+                         "notesUrl":  "https://github.com/notevine/notevine-releases/releases/tag/v0.2.0",
+                         "apk":  {
+                                     "url":  "https://github.com/notevine/notevine-releases/releases/download/v0.2.0/Notevine-beta-0.2.0.apk",
+                                     "sha256":  "f325daef62e9675a7f52ebdfe3e46e96c1acf091b0a6313ca3be35fb14e9983e",
+                                     "size":  26698994,
+                                     "abis":  [
+                                                  "arm64-v8a"
+                                              ]
+                                 }
+                     },
+                     {
                          "versionCode":  382,
                          "versionName":  "beta 0.1.1",
                          "packageName":  "app.notevine",
