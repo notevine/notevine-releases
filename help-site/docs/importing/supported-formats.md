@@ -39,7 +39,7 @@ A Google Docs or Slides link is only a pointer to a file in the cloud. Download 
 
 - Pictures: up to 256 MB each.
 - PDF files: up to 512 MB each.
-- Each file stops at about 1,000 pages. A migration imports many files, and the limit applies to each file.
+- Each file stops at 5,000 pages. A migration imports many files, and the limit applies to each file.
 - Notevine needs about 64 MB of free storage to import.
 
 ## Related topics

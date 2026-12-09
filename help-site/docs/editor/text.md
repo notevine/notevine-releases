@@ -14,7 +14,7 @@ Add typed text to a page and format the text box or selected text.
 
 ## Use it
 
-Choose Text and drag on the page to make a text box. Tap existing text to edit it.
+Choose Text and tap or drag on the page to make a text box. Tap existing text to edit it.
 
 ## Options
 

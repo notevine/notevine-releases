@@ -42,6 +42,22 @@ Links can open a page, a section or another notebook.
 <td><img src="docs/images/pages-vertical-stack.webp" alt="Photosynthesis and Light reactions stacked vertically in Pages view"></td>
 <td><img src="docs/images/infinite-canvas-notebook-overview.webp" alt="The entire Biology 101 notebook in Infinite Canvas view, with six page clusters around the notebook title"></td>
 </tr>
+<tr>
+<th width="50%">Simple and Advanced toolbars</th>
+<th width="50%">Focus mode</th>
+</tr>
+<tr>
+<td><img src="docs/images/toolbar-layout-comparison.webp" alt="Side-by-side comparison of Simple and Advanced toolbar presets"></td>
+<td><img src="docs/images/focus.webp" alt="Side-by-side comparison of the editor with Focus mode off and on"></td>
+</tr>
+<tr>
+<th width="50%">Split view</th>
+<th width="50%">Page setup and color picker</th>
+</tr>
+<tr>
+<td><img src="docs/images/split-panes.webp" alt="Two parts of the same Biology 101 notebook open side by side in split view"></td>
+<td><img src="docs/images/page-setup.webp" alt="Page setup panel with paper size, color, pattern, and opacity controls"></td>
+</tr>
 </table>
 
 <table>
@@ -248,8 +264,6 @@ Turn off **Check once a day** under **Settings, Help and about** to stop the dai
 **Will my notes survive an update?** Yes. Notes stay after updates and even after app deletion. 
 
 ## Future plans
-
-UI Presets - A new preset for a simpler UI. Only shows the basics
 
 Drive Sync - Drive sync is currently working in alpha but is not currently in beta builds. It is currently read only. I am still polishing the implementation and also working on allowing write access as well. It will most likely release in beta 1.1
 

@@ -37,6 +37,7 @@ Choose a topic on the left, or search above. The same guide is in the app under 
 <div class="nv-topics" markdown>
 
 - [The toolbar](editor/toolbar/index.md)<br>The toolbar holds your notebook tools, undo and redo. Open a tool guide below to learn how it works.
+- [Focus](editor/focus.md)<br>Clear the page while you write. The main toolbar stays.
 - [Creative brush](editor/creative-brush.md)<br>Draw with the creative brush and adjust its ink settings.
 - [Eraser](editor/eraser.md)<br>Erase ink with the Eraser, using whole-stroke or partial erasing.
 - [Finger input](editor/finger-input.md)<br>Choose whether finger touch can draw on the page.
@@ -122,6 +123,7 @@ Choose a topic on the left, or search above. The same guide is in the app under 
 - [Choose toolbar buttons](customization/toolbar-configuration.md)<br>You can hide the toolbar buttons you never use and change their order. Undo and Redo always stay visible.
 - [Light and dark theme](customization/appearance.md)<br>Notevine can use a light or dark look, or follow your device's setting. The theme changes how the app looks, not what your notes contain.
 - [Stylus and touch gestures](customization/stylus-and-gestures.md)<br>Choose whether a finger can draw, which gestures undo and redo, and what the S Pen button does. Turn gestures off if they get in your way.
+- [Share usage summary](customization/usage-summary.md)<br>Share usage summary is off by default. If you turn it on, Notevine sends your tablet details once and a short weekly list of features and file formats you used. It never sends your notes.
 
 </div>
 

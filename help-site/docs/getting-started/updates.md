@@ -27,7 +27,7 @@ If you installed Notevine from an app store, update it there instead.
 
 In Settings, under Help and about, tap Report a bug or Send feedback. A short form opens on GitHub with your app version and tablet model filled in. Reports are public, so leave out anything private.
 
-To help with a crash, tap Save diagnostics report and attach the file. It holds no notebook content.
+To help with a crash, open Advanced under Help and about, tap Save diagnostics report, and attach the file. It holds no notebook content.
 
 ## Related topics
 

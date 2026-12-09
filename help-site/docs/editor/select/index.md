@@ -14,7 +14,7 @@ Select handwriting and objects to move, resize, copy, style or export them.
 
 ## Use it
 
-Choose Select and draw around items. Free draws a lasso, Box selects a rectangle, and Screenshot captures an area. After another tool, Select returns as Free or Box.
+Choose Select and draw around items. Free draws a lasso, Box selects a rectangle, and Screenshot captures an area. In Simple layout, Screenshot and Export pages sit under the More button in the Select options row. After another tool, Select returns as Free or Box.
 
 A lasso selects an item when about 10% is inside the loop. Pictures and text select on any overlap.
 
@@ -33,8 +33,8 @@ The toolbar shows actions that fit the selection.
 - Callout 1: Cut, Copy, Paste, Send to an assistant, Delete and Duplicate. Paste reads Paste page when the clipboard holds a page.
 - Export page, or Export 3 pages, when the lasso covers whole pages in Infinite view.
 - Callout 2: the color button opens a row of colors below the toolbar for ink and shapes.
-- After the color button: Crop image (for a picture), Done and Add to symbols.
-- Callout 3: the resize mode buttons and the three-dot More button. See Resize modes.
+- After the color button: Crop image (for a picture) and Add to symbols.
+- Callout 3: the resize mode buttons, Done (the check mark) and the three-dot More button. See Resize modes.
 - The plus button in the color row opens any other color.
 
 ## Resize modes
@@ -52,7 +52,7 @@ Tap the three-dot button for more selection actions.
 ![The selection actions grid with a short list under it.](../../help-img/select-more-actions.webp)
 
 1. Bring to front, Send to back and Group.
-2. Flip horizontally, Flip vertically and Ungroup.
+2. Flip sideways, Flip upside down and Ungroup.
 3. Lock and Insert space.
 
 The list under the grid has Convert to text, Delete page or layer, Fill shapes, links, ink layers and, for an equation, Edit equation, when they apply.

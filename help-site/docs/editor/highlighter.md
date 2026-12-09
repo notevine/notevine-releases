@@ -10,7 +10,7 @@ description: "Use the highlighter to mark text or parts of a page with transluce
 Use the highlighter to mark text or parts of a page with translucent ink.
 { .nv-summary }
 
-![Highlighter selected in the toolbar, with a yellow stroke over the word sunlight. Callout 1 marks the tool, 2 the stroke and 3 the width and color options.](../help-img/tool-highlighter.webp)
+![Highlighter selected in the Simple toolbar, with a yellow stroke over Chlorophyll. Callout 1 marks the tool, 2 the stroke, and 3 width and color.](../help-img/tool-highlighter.webp)
 
 ## Use it
 

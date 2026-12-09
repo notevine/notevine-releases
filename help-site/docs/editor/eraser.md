@@ -10,17 +10,21 @@ description: "Erase ink with the Eraser, using whole-stroke or partial erasing."
 Erase ink with the Eraser, using whole-stroke or partial erasing.
 { .nv-summary }
 
-![Eraser selected in the toolbar, with a partly erased word. Callout 1 marks the tool, 2 the stroke and 3 the size and Whole or Partial mode.](../help-img/tool-eraser.webp)
+![Callout 1 marks Eraser, 2 marks width and mode, and 3 marks the broom that opens the Clear menu.](../help-img/tool-eraser.webp)
 
 ## Use it
 
 1. Choose Eraser in the toolbar.
-2. Drag over the strokes you want to remove.
-3. Choose an eraser width, and Whole or Partial mode.
+2. Choose an eraser width and Whole or Partial mode.
+3. Drag over the strokes you want to remove.
 
 ## Options
 
 Tap Eraser again to set its width, and choose Whole or Partial mode.
+
+## Clear
+
+Tap Clear (the broom) at the end of the eraser options. Choose Clear this page or Clear whole notebook. Undo brings it back. A very large clear asks first, because it cannot be undone.
 
 ## Undo
 

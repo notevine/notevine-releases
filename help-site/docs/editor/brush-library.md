@@ -18,7 +18,7 @@ Tap the selected Pen, Highlighter or creative brush again. A selected thickness 
 
 The library opens next to the main toolbar. Use Search brushes to filter the current category. On narrow windows, use the category menu and the Brushes back button.
 
-Recent keeps your last eight selected presets. Favorites contains starred presets. Basics contains the original pens and your custom presets. Painting contains brushes such as watercolor, gouache, dry brush, round brush and flat brush.
+Recent keeps your last eight selected presets. Favorites contains starred presets, in the same order as the favorites bar. Basics contains the original pens and your custom presets. Painting contains brushes such as watercolor, gouache, dry brush, round brush and flat brush.
 
 ## Select and customize
 
@@ -34,7 +34,17 @@ A brush shows only the tabs it uses. At 100%, flow, taper, spacing, grain and sc
 
 Changes belong to the selected preset. The ordinary Pen controls also remember changes to the selected pen preset. These settings are shared between Pages and Infinite Canvas.
 
+To change the order, hold a brush and drag it up or down. This works in every category except Recent, and not while you search.
+
 Use Favorite to star a brush. In More brush actions, choose Save as new brush to create a preset. The menu also has Rename, Duplicate, and either Reset to built-in or Delete. The library holds up to 160 presets.
+
+## Favorites bar
+
+![The star and the Favorites bar above the Photosynthesis page.](../help-img/brush-favorites-bar.webp)
+
+Your favorite brushes show under the toolbar when the pen or highlighter is in use. Tap the star in the tool options to hide or show them. Star a brush in the library to add it at the end; unstar it to remove it. Hold a brush and drag it to change the order. Each brush shows a sample stroke, so one tap switches to it. Press and hold a brush to see its name. With **Show tool names** on, you can also rest the pen over it. Up to five show at once; scroll for more. More (the three dots) opens the brush library. Tap the star again to hide the bar.
+
+To move the bar, drag its grip. The bar slides along the screen edges and the sides of the toolbars, and never covers another toolbar. At the left or right edge it turns vertical. To attach it under the toolbar again, drop it near the toolbar.
 
 ## Brush types
 

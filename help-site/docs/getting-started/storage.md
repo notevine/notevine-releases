@@ -13,7 +13,7 @@ Notevine keeps your notebooks on this tablet and saves a portable copy of each o
 ## Where notebooks live
 
 1. Notevine always keeps a private working copy of each notebook on the tablet, so writing is fast and works offline.
-2. When you first set up Notevine, you choose a folder. Notevine saves a .notevine copy of each notebook there after you edit it. These are ordinary files you can copy to a computer or a USB drive, and they stay if you uninstall the app.
+2. The first time you open Home, you choose a folder. Notevine saves a .notevine copy of each notebook there after you edit it. These are ordinary files you can copy to a computer or a USB drive, and they stay if you uninstall the app.
 3. To change the folder, open Settings, Library and files, Notebook storage.
 
 ## Storage use

@@ -13,18 +13,18 @@ A notebook holds your pages. You make one from the library, then start writing o
 ## Create a notebook
 
 1. Open the library.
-2. Tap the new button and choose New notebook.
-3. Type a name and confirm. The notebook opens on a blank page.
+2. Tap **New** and choose **Notebook**. It opens at once on a blank page.
+3. To rename it, open its menu in the library and choose **Rename**.
 
 ## Write on the page
 
 1. Pick the pen from the [toolbar](../editor/toolbar/index.md).
-2. Write on the page with your stylus or finger.
+2. Write on the page with your stylus. A finger scrolls the page until you turn on finger drawing in the toolbar.
 3. Tap Undo in the toolbar to take back a stroke.
 
 ## Add pages
 
-Tap **Add page** in the toolbar. Under **Position**, choose **After current** or **Before current**. In Pages view, the current pages are the pages fully on screen. In Infinite view, the current page is the one that fills most of the screen. You can also switch to an [infinite canvas](../editor/pages-vs-canvas.md), which is one large surface instead of separate pages.
+In Pages view with pages that scroll up and down, scroll to the end and tap **New page** under the last page. For more choices, tap **Add page** in the toolbar. Under **Position**, choose **After current**, **Before current**, **First** or **Last**. In Pages view, the current pages are the pages fully on screen. In Infinite view, the current page is the one that fills most of the screen. You can also switch to an [infinite canvas](../editor/pages-vs-canvas.md), which is one large surface instead of separate pages.
 
 ## Find it later
 

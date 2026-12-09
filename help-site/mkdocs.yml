@@ -16,6 +16,7 @@ nav:
   - "Writing & Editing":
       - "The toolbar":
           - editor/toolbar/index.md
+          - "Focus": editor/focus.md
           - "Creative brush": editor/creative-brush.md
           - "Eraser": editor/eraser.md
           - "Finger input": editor/finger-input.md
@@ -74,6 +75,7 @@ nav:
       - "Choose toolbar buttons": customization/toolbar-configuration.md
       - "Light and dark theme": customization/appearance.md
       - "Stylus and touch gestures": customization/stylus-and-gestures.md
+      - "Share usage summary": customization/usage-summary.md
   - "Troubleshooting":
       - "Import problems": troubleshooting/import-problems.md
       - "Where are my files": troubleshooting/where-are-my-files.md

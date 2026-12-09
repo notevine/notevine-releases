@@ -15,7 +15,7 @@ Short tours that show a tool and then ask you to try it in your own notebook. Ea
 1. Open Help. The Guided tours cards are at the top of the Help home.
 2. Tap a tour. It starts in the open notebook, or in the next notebook you open.
 
-![A tour card for the step Change the colour, with its progress dashes, the task Pick a colour or size, and Skip.](../help-img/tour-step.webp)
+![The Notevine highlights card with five progress steps, a prompt to try Focus, and a Skip button.](../help-img/tour-step.webp)
 
 3. You can also start Editor basics from Settings, under Help and about.
 
@@ -27,6 +27,7 @@ Short tours that show a tool and then ask you to try it in your own notebook. Ea
 
 ## The tours
 
+- **Notevine highlights:** try Focus, switch between Pages and Infinite views, and find navigation and Help. The introduction offers this tour.
 - **Editor basics:** writing, undo and redo, pen colours, selecting and the two views.
 - **Pages and Infinite:** the pages panel, adding pages and finding your way on the canvas.
 - **Tools:** highlighter, eraser, shapes and text.
