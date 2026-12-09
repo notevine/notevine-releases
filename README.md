@@ -25,66 +25,188 @@
 
 </div>
 
-## Why Notevine
+## Notebooks
 
-Notevine combines structured **Pages view** with an **Infinite canvas** in the same notebook, with pro-grade brushes, Focus mode, and split view.
+### Pages and infinite canvas
+
+Pages view puts your notebook in reading order. Infinite canvas lets you zoom and pan across the same pages, with room to write around them. Switch views at any time.
+
+Links can open a page, a section or another notebook.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="docs/images/infinite-canvas-notebook-overview.webp" alt="The Biology 101 notebook in Infinite Canvas view, with six page clusters around the notebook title"><br>
-<b>Pages and infinite canvas</b><br>
-Read pages in order or spread every page across one endless canvas with room to write between them. Switch views any time.
+<th width="50%">Pages view</th>
+<th width="50%">Infinite canvas</th>
+</tr>
+<tr>
+<td><img src="docs/images/pages-vertical-stack.webp" alt="Photosynthesis and Light reactions stacked vertically in Pages view"></td>
+<td><img src="docs/images/infinite-canvas-notebook-overview.webp" alt="The entire Biology 101 notebook in Infinite Canvas view, with six page clusters around the notebook title"></td>
+</tr>
+<tr>
+<th width="50%">Split view</th>
+<th width="50%">Focus mode</th>
+</tr>
+<tr>
+<td><img src="docs/images/split-panes.webp" alt="Two parts of the same Biology 101 notebook open side by side in split view"></td>
+<td><img src="docs/images/focus.webp" alt="Side-by-side comparison of the editor with Focus mode off and on"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="58%">
+
+<img src="docs/images/brush-library.webp" alt="Brush library with brush categories, a live stroke preview, line style, size and opacity, and settings tabs">
+
 </td>
-<td width="50%" valign="top">
-<img src="docs/images/split-panes.webp" alt="Two parts of the same Biology 101 notebook open side by side in split view"><br>
-<b>Split view</b><br>
-Keep two notebooks open side by side, or view two different parts of the same notebook at once with live edits in both panes.
+<td width="42%" valign="top">
+
+### Brush library
+
+The brush library has pens, pencils, markers, paint and calligraphy brushes, sorted into categories. Size, opacity and color sit at the top of each brush's settings, and tabs below them hold pressure, taper, flow, grain and more. The toolbar also has a highlighter, an eraser, a ruler, shapes, tables, sticky notes and images.
+
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="docs/images/brush-library.webp" alt="Brush library with categories, live stroke preview, line style, size and opacity, and settings tabs"><br>
-<b>Brush library and real ink</b><br>
-Fountain pens, pencils, markers, paint, and calligraphy brushes with pressure, taper, grain, true behind-ink highlighters, and a movable favorites bar.
+<td colspan="2" valign="top">
+
+### Document and Ink Layers
+
+A document layer is a named group of pages on the canvas. Ink layers keep parts of your writing apart. You can hide, lock, fade or reorder a layer, and move a lasso selection to a layer of its own. Document and ink layers are accessible on the layer toolbar.
+
+<p align="center">
+<img src="docs/images/infinite-sections.webp" alt="The Cell layer on the infinite canvas, containing three Biology 101 pages" width="80%">
+<img src="docs/images/layer-toolbar.webp" alt="Layer toolbar with document layer cards and tabs for document and ink layers" width="7%">
+</p>
+
 </td>
-<td width="50%" valign="top">
-<img src="docs/images/focus.webp" alt="Side-by-side comparison of the editor with Focus mode off and on"><br>
-<b>Simple toolbar and Focus mode</b><br>
-Start with the clean Simple preset or switch to Advanced. Tap the eye to hide side and bottom toolbars while you write.
+</tr>
+<tr>
+<td width="58%">
+
+<img src="docs/images/infinite-clusters.webp" alt="The full Biology 101 notebook zoomed out on the infinite canvas, with six named clusters arranged around the notebook title">
+
+</td>
+<td width="42%" valign="top">
+
+### Clusters
+
+Clusters lays a notebook out on the infinite canvas by document layer. Each layer becomes a row of pages, with the first layer in the middle and the others around it. Run it from **Canvas and arrange** in the notebook menu.
+
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+
+### Library
+
+The home screen shows your folders and notebooks, with Recent, Favorites and Bin tabs. Favorites collects the pages you starred in any notebook. Tap the storage size to see how much space each folder and notebook uses.
+
+</td>
+<td width="58%">
+
+<img src="docs/images/library.webp" alt="Home screen library with folders and notebooks, and tabs for Library, Recent, Favorites and Bin">
+
 </td>
 </tr>
 </table>
 
-## Built for studying and deep work
+## Audio and video
+
+### Audio recording with linked notes
+
+Record audio in a notebook, or add an audio file. It appears on the page as a card with a play button and a waveform. Recordings are also saved to the audio library, so you can add them to other notebooks.
+
+With **Link to notes** on, a recording stores when each stroke, text box and shape was written. Play the recording with Recall to replay those changes and highlight the linked writing in blue. Tap a linked line to play the audio from that moment.
+
+<p align="center">
+<img src="docs/images/audio.webp" alt="Week 3 lecture playing with Recall, highlighting part of Light splits water in blue" width="100%">
+</p>
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<img src="docs/images/audio.webp" alt="Week 3 lecture playing with Audio Recall, highlighting linked writing in blue"><br>
-<b>Audio Recall</b><br>
-Record lectures while you write. Tap any word later to jump straight to what was being said when you wrote it.
+<td width="58%">
+
+<img src="docs/images/video.webp" alt="A NASA video about photosynthesis embedded on the infinite canvas next to a page of notes">
+
 </td>
-<td width="33%" valign="top">
-<img src="docs/images/calculator.webp" alt="Floating graphing calculator open over a notebook"><br>
-<b>Calculator and equations</b><br>
-Solve algebra, calculus, fractions, and graphs in a floating calculator, or insert editable equations and saved symbols.
-</td>
-<td width="33%" valign="top">
-<img src="docs/images/migration-start.webp" alt="Import screen offering Goodnotes, Notability, Samsung Notes, Notewise, and OneNote"><br>
-<b>Bring your notes</b><br>
-Import notebooks from Goodnotes, Notability, Notewise, Samsung Notes, and OneNote, plus PDFs up to 5,000 pages.
+<td width="42%" valign="top">
+
+### Video embedding
+
+Add a video file from the tablet, or paste a link from YouTube, Vimeo, Dailymotion, Loom, Streamable or TED. The video plays where you put it, on a page or on the canvas. You can trim it, move it to a floating player or play it full screen.
+
 </td>
 </tr>
 </table>
 
-### More included
+## Math tools
 
-- **Document and ink layers.** Group pages into named clusters on the infinite canvas, and hide, lock, fade, or reorder ink layers from the Layers rail.
-- **Custom paper and colors.** Ruled, grid, dot, isometric, music, or blank paper with adjustable pattern opacity, custom page colors, and an eyedropper.
-- **Video and links.** Embed local videos or YouTube/Vimeo links on a page, and link objects to pages, sections, other notebooks, or websites.
-- **AI assistant sidebar and Canvas LMS.** Open ChatGPT, Claude, or Gemini beside your notes with your own account (no API keys), or track upcoming Canvas assignments next to your class notebooks.
-- **Offline library and search.** Organize folders, star favorite pages, search typed text, PDFs, and offline handwriting, and keep portable copies in a folder you choose.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="docs/images/calculator.webp" alt="Calculator panel open over a notebook">
+
+### Calculator and graphing
+
+The calculator floats over the notebook. It works with exact fractions, algebra, calculus and unit conversion, and keeps a history. You can graph several functions, trace points on them and insert the graph into the page.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="docs/images/add-tile.webp" alt="Equation database with built-in equations and an add equation tile">
+
+### Equation and symbol libraries
+
+Insert equations and figures from the built-in libraries, or save your own drawings as symbols to reuse. An inserted equation stays editable instead of turning into an image.
+
+</td>
+</tr>
+</table>
+
+## AI assistant sidebar
+
+The sidebar has tabs for ChatGPT, Claude and Gemini. Each tab opens that service's own website, and you sign in with your own account. Notevine doesn't use API keys.
+
+A picture leaves the tablet only when you tap Attach, or Use when the service asks for a file. You still press send on the service's site. Dragging a file from Files onto the sidebar sends that file at once. Turn the tabs on under **Settings, Tools, AI assistants in the sidebar**.
+
+<p align="center">
+<img src="docs/images/ai-sidebar.webp" alt="The ChatGPT tab open in the sidebar beside a handwritten page, with the page ready to attach" width="70%">
+</p>
+
+## Import and integrations
+
+<table>
+<tr>
+<td width="42%" valign="top">
+
+### Import from other apps
+
+Bring in notebooks from Goodnotes, Notability, Notewise, Samsung Notes and OneNote, from a backup or a folder. Nothing is copied until you confirm.
+
+</td>
+<td width="58%">
+
+<img src="docs/images/migration-start.webp" alt="Import screen that offers Goodnotes, Notability, Samsung Notes, Notewise and OneNote">
+
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+
+### Canvas LMS
+
+Link a folder or notebook to a Canvas course to see the course's upcoming work and announcements next to your notes. Notevine never submits anything for you.
+
+</td>
+<td width="58%">
+
+<img src="docs/images/canvas-panel.webp" alt="Canvas panel showing upcoming work and recent announcements">
+
+</td>
+</tr>
+</table>
 
 ## Install
 
