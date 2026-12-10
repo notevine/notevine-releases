@@ -1,8 +1,8 @@
 # Privacy policy
 
-Last updated: 2026-12-05. Applies to Notevine for Android, alpha 0.9.5 and later.
+Last updated: 2026-12-10. Applies to Notevine for Android, alpha 0.9.5 and later.
 
-Notevine is a note-taking app. Your notebooks belong to you. The app has no account system, no ads and no crash reporting service. I receive nothing from your tablet unless you send it yourself, for example in a bug report, or you turn on Share usage summary.
+Notevine is a note-taking app. Your notebooks belong to you. The app has no account system, no ads and no crash reporting service. Apart from an anonymous user count, which you can turn off, I receive nothing from your tablet unless you send it yourself, for example in a bug report, or you turn on Share usage summary.
 
 ## What stays on your tablet
 
@@ -14,7 +14,7 @@ Notevine is a note-taking app. Your notebooks belong to you. The app has no acco
 
 ## Features that use the internet
 
-Each of these is optional, except the daily update check, which you can turn off. Nothing else is sent until you turn the feature on or use it.
+Each of these is optional, except the daily update check and the user count, which you can turn off. Nothing else is sent until you turn the feature on or use it.
 
 | Feature | What is sent, and to whom |
 |---|---|
@@ -23,7 +23,8 @@ Each of these is optional, except the daily update check, which you can turn off
 | Web videos | When you add or play a YouTube, Vimeo, Dailymotion, Loom, Streamable or TED video, the tablet loads it from that service. YouTube videos use the privacy-enhanced youtube-nocookie.com player. |
 | Document scanner | Scanning uses Google Play services on the tablet. |
 | Update check | Once a day, Notevine reads a small public file from GitHub to see if a newer version exists. GitHub receives your IP address and the app version, as with any web request. You can turn this off in Settings, Help and about. Updates download from GitHub only when you tap Download. |
-| Share usage summary | Off until you turn it on. Notevine sends your tablet's model, processor, memory and screen resolution once, then a weekly list of the features and file formats you used. See Share usage summary below. |
+| User count | On by default. Notevine sends the app version and the week date once per install and once per week in which you open the app, so I can count users. See User count below. |
+| Share usage summary | Off until you turn it on. Notevine sends your tablet's model, processor, memory, screen resolution and Android version once, and again after an Android update, then a weekly list of the features and file formats you used. See Share usage summary below. |
 | Bug reports and feedback | These open a form on GitHub in your browser. The link carries the app version, the Android version and the tablet model, so GitHub receives them when the form opens, before you submit anything. You can edit or remove them in the form. Reports on GitHub are public, so do not include private information. |
 
 ## Share usage summary
@@ -32,7 +33,7 @@ This option is off until you turn it on. Notevine asks once, during setup or aft
 
 When it is on, Notevine sends:
 
-- Once: your tablet's manufacturer, model, processor, memory and screen resolution.
+- Once, and again after an Android update: your tablet's manufacturer, model, processor, memory, screen resolution and Android version.
 - After each week in which you opened a notebook: which features and file formats you used at least once that week. The list uses fixed names such as PDF or Infinite Canvas, with no counts or times.
 - A random receipt number with each report, so a retry is not counted twice.
 
@@ -42,6 +43,18 @@ Reports are sent only while Notevine is open and online, never in the background
 
 When you turn it off, Notevine deletes reports it has not sent and stops recording. A report already being sent at that moment can still arrive. Notevine keeps one random receipt number so your tablet is not counted twice if you turn it on again. Totals already received are pooled with other reports and cannot be separated by person.
 
+## User count
+
+This is on by default. It lets me count how many people install and open Notevine. Turn it off in Settings, Help and about, with Count me in user totals.
+
+While it is on, Notevine sends:
+
+- Once per install: the app version number and the current week date.
+- Once per UTC week in which you open the app: the app version number and the current week date.
+- A new random receipt number with each report, so a retry is not counted twice.
+
+It never sends your notes, filenames, tablet model, account details or an install ID. Reports go to the same server as Share usage summary, are sent only while Notevine is open and online, and are added to totals per app version. When you turn it off, Notevine deletes count reports it has not sent. A report already being sent at that moment can still arrive.
+
 ## Your control
 
 - Delete a notebook, then empty the Bin, to remove it from the tablet. Deleted recordings are removed with their notebook.
@@ -49,7 +62,7 @@ When you turn it off, Notevine deletes reports it has not sent and stops recordi
 
 ## Data Collection
 
-Apart from Share usage summary, which you turn on yourself, Notevine does not collect information from anyone.
+Apart from the user count, which you can turn off, and Share usage summary, which you turn on yourself, Notevine does not collect information from anyone.
 
 ## Changes and contact
 
