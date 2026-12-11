@@ -30,26 +30,26 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/library.webp" alt="Library with colored Chemistry and History folders and note cards that show a preview of their first page"><br>
-<b>A library you can scan</b><br>
-Note cards show a preview of the first page. Folders keep the color you give them, and Recent, Favorites and the Bin are one tap away.
-</td>
-<td width="50%" valign="top">
 <img src="docs/images/pages-vertical-stack.webp" alt="Photosynthesis and Light reactions stacked vertically in Pages view"><br>
 <b>Pages view</b><br>
 Read and write in page order with ruled, grid, dot, isometric, music, or blank paper and adjustable pattern opacity.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="docs/images/infinite-canvas-notebook-overview.webp" alt="The entire Biology 101 notebook in Infinite Canvas view, with six page clusters around the notebook title"><br>
 <b>Infinite canvas</b><br>
 Spread every page across one endless canvas with room to write between them, named clusters, and a minimap. Switch views any time.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="docs/images/split-panes.webp" alt="Two parts of the same Biology 101 notebook open side by side in split view"><br>
 <b>Split view</b><br>
 Open two notebooks side by side, or view two parts of the same notebook at once with live edits in both panes.
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/migration-start.webp" alt="Import screen offering Goodnotes, Notability, Samsung Notes, Notewise, and OneNote"><br>
+<b>Bring your notes and documents</b><br>
+Import notebooks from Goodnotes, Notability, Notewise, Samsung Notes, and OneNote. Open PDF, Word, and PowerPoint files, up to 5,000 pages, and write on them.
 </td>
 </tr>
 </table>
@@ -112,22 +112,7 @@ Open ChatGPT, Claude, or Gemini beside your notes with your own account (no API 
 </tr>
 </table>
 
-## Imports and school
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="docs/images/migration-start.webp" alt="Import screen offering Goodnotes, Notability, Samsung Notes, Notewise, and OneNote"><br>
-<b>Bring your notes and documents</b><br>
-Import notebooks from Goodnotes, Notability, Notewise, Samsung Notes, and OneNote. Open PDF, Word, and PowerPoint files, up to 5,000 pages, and write on them.
-</td>
-<td width="50%" valign="top">
-<img src="docs/images/canvas-panel.webp" alt="Canvas panel showing upcoming work and recent announcements"><br>
-<b>Canvas LMS</b><br>
-Link a folder or notebook to a Canvas course to track upcoming assignments and announcements beside your notes.
-</td>
-</tr>
-</table>
+Students on Canvas LMS can link a folder or notebook to a course and see upcoming assignments and announcements beside their notes.
 
 ## Install
 
