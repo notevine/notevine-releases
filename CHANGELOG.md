@@ -1,5 +1,36 @@
 # Changelog
 
+## Beta 0.2.1
+
+_Smoother zoom, a new Settings and refreshed library cards, 2026-12-10_
+
+### New
+- Settings has an Extensions page. Hide Calculator, Canvas, Files and the equation and symbol libraries from the toolbar, and change their settings below each switch.
+- Settings is in clearer groups: General, Editor and toolbar, Pen and touch, Library and files, and Import and restore.
+- Each pen and highlighter has its own Hold to straighten switch, on the Pen tab of the brush library.
+- Note cards show fast previews of the first page, with small PDF, PPTX and DOCX tags.
+- Settings shows pictures for layout choices, such as Simple or Advanced and the writing hand.
+
+### Improved
+- Scrolling, zooming and writing are smoother on older and budget tablets, such as the Galaxy Tab S6 Lite, and PDF, DOCX and PPTX files open faster.
+- Live ink takes less work to draw on Android 13 and older.
+- Notes save on their own. A message with Retry shows only while saving fails.
+- Folder cards match note cards, and the library list matches the grid.
+- Customize folder has a live folder preview and a row of colors.
+- Long Settings pages fade at the edges, and Settings descriptions are shorter.
+- Pages stay sharper while you zoom out. On fast tablets, the next level of detail is prepared ahead while you zoom in.
+- Very thin lines in PDFs, such as circuit wires, keep a much steadier weight while you zoom.
+- PDF pages fade between their soft and sharp versions instead of jumping.
+
+### Fixed
+- The page no longer darkens slightly at each pen down on 120 Hz tablets.
+- Deleting a note from the Bin also removes its file from your notes storage folder, unless the file was changed outside the app.
+- On the Infinite canvas, ink beside a page has the same thickness as ink on the page.
+- Switching between light and dark mode no longer changes the size of the UI or the page.
+- Tapping a minimap arrow no longer flashes a bar.
+- The pen button no longer shows a dot.
+- The toolbar preset picker no longer comes back after you save a preset.
+
 ## Beta 0.2.0
 
 _Faster notes, Focus mode, and a calmer toolbar, 2026-12-08_
