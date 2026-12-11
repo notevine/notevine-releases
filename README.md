@@ -25,7 +25,7 @@
 
 </div>
 
-## Notebooks
+## Notebooks your way
 
 <table>
 <tr>
@@ -54,7 +54,7 @@ Import notebooks from Goodnotes, Notability, Notewise, Samsung Notes, and OneNot
 </tr>
 </table>
 
-## Writing and math
+## Write and solve
 
 <table>
 <tr>
@@ -83,7 +83,7 @@ Floating calculator with exact fractions, algebra, calculus, unit conversion, an
 </tr>
 </table>
 
-## Media, AI, and school
+## Built for class
 
 <table>
 <tr>
