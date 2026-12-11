@@ -54,7 +54,7 @@ Import notebooks from Goodnotes, Notability, Notewise, Samsung Notes, and OneNot
 </tr>
 </table>
 
-## Writing
+## Writing and math
 
 <table>
 <tr>
@@ -71,19 +71,19 @@ Start with the clean Simple preset or switch to Advanced. Tap the eye to hide si
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/infinite-sections.webp" alt="The Cell layer on the infinite canvas, containing three Biology 101 pages"><br>
-<b>Document and ink layers</b><br>
-Group pages into document layers and keep writing separate on ink layers. Hide, lock, fade, or reorder layers from the Layers rail.
-</td>
-<td width="50%" valign="top">
 <img src="docs/images/add-tile.webp" alt="Equation database with built-in equations and an add equation tile"><br>
 <b>Equations and symbols</b><br>
 Insert editable equations and science figures from built-in libraries, or save your own drawings as reusable symbols.
 </td>
+<td width="50%" valign="top">
+<img src="docs/images/calculator.webp" alt="Calculator panel open over a notebook"><br>
+<b>Calculator and graphing</b><br>
+Floating calculator with exact fractions, algebra, calculus, unit conversion, and multi-function graphing you can insert into your notes.
+</td>
 </tr>
 </table>
 
-## Media, math, and AI
+## Media, AI, and school
 
 <table>
 <tr>
@@ -100,19 +100,17 @@ Add video files or links from YouTube, Vimeo, Dailymotion, Loom, Streamable, or 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/calculator.webp" alt="Calculator panel open over a notebook"><br>
-<b>Calculator and graphing</b><br>
-Floating calculator with exact fractions, algebra, calculus, unit conversion, and multi-function graphing you can insert into your notes.
-</td>
-<td width="50%" valign="top">
 <img src="docs/images/ai-sidebar.webp" alt="The ChatGPT tab open in the sidebar beside a handwritten page"><br>
 <b>AI assistant sidebar</b><br>
 Open ChatGPT, Claude, or Gemini beside your notes with your own account (no API keys). Pages are sent only when you tap Attach.
 </td>
+<td width="50%" valign="top">
+<img src="docs/images/canvas-panel.webp" alt="Canvas course dashboard beside the Weekly tasks panel with upcoming deadlines"><br>
+<b>Canvas LMS</b><br>
+Link a folder or notebook to a Canvas course to track upcoming assignments and announcements beside your notes.
+</td>
 </tr>
 </table>
-
-Students on Canvas LMS can link a folder or notebook to a course and see upcoming assignments and announcements beside their notes.
 
 ## Install
 
@@ -165,7 +163,7 @@ Turn off **Check once a day** under **Settings, Help and about** to stop the dai
 
 ## Future plans
 
-- **Google Drive sync.** It works in alpha builds, read only for now. I am polishing it and adding write access. It will most likely ship in beta 1.1.
+- **Google Drive sync.** It works in alpha builds, read only for now. I am polishing it and adding write access. It will ship at a later date.
 - **Widgets.** Building on audio and video embedding, with 3D diagrams and graphs among others. Requests are welcome.
 - **More import formats.**
 - **Your feature requests.** [Send an idea](https://github.com/notevine/notevine-releases/issues/new/choose).
