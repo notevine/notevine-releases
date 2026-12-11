@@ -8,7 +8,7 @@ _Smoother zoom, a new Settings and refreshed library cards, 2026-12-10_
 - Settings has an Extensions page. Hide Calculator, Canvas, Files and the equation and symbol libraries from the toolbar, and change their settings below each switch.
 - Settings is in clearer groups: General, Editor and toolbar, Pen and touch, Library and files, and Import and restore.
 - Each pen and highlighter has its own Hold to straighten switch, on the Pen tab of the brush library.
-- Note cards show fast previews of the first page, with small PDF, PPTX and DOCX tags.
+- Redesigned library cards on Home. Notes show a preview of the first page with small PDF, PPTX and DOCX tags, and folders keep their color in the grid and the list.
 - Settings shows pictures for layout choices, such as Simple or Advanced and the writing hand.
 
 ### Improved
