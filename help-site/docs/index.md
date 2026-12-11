@@ -112,6 +112,7 @@ Choose a topic on the left, or search above. The same guide is in the app under 
 - [Edit and save symbols](libraries/symbols.md)<br>Edit a symbol's own lines. Save drawings as symbols and use the Saved list to place and manage them.
 - [Graphs and inserting results](calculator/graphs-and-insert.md)<br>The calculator can graph several functions and trace points on them. You choose what to add to your notebook, and closing the calculator adds nothing.
 - [Files panel](extensions/files.md)<br>Browse local folders and add supported files to a notebook from the Files panel.
+- [Show or hide extensions](extensions/show-hide.md)<br>Choose which extension buttons show on the toolbar.
 
 </div>
 

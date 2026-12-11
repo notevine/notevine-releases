@@ -22,7 +22,7 @@ Notebook information includes notebook details and save status. A notebook made 
 
 ## Assistant tabs
 
-Turn on the assistants you want in Settings, Tools, AI assistants. ChatGPT, Claude and Gemini each open their own website in a tab. Sign in with your own account on that website. Notevine has no API keys for them.
+Turn on the assistants you want in Settings, Extensions, AI assistants. ChatGPT, Claude and Gemini each open their own website in a tab. Sign in with your own account on that website. Notevine has no API keys for them.
 
 ## Send a picture
 

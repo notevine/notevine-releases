@@ -70,6 +70,7 @@ nav:
       - "Edit and save symbols": libraries/symbols.md
       - "Graphs and inserting results": calculator/graphs-and-insert.md
       - "Files panel": extensions/files.md
+      - "Show or hide extensions": extensions/show-hide.md
   - "Customization":
       - "Settings": customization/settings-overview.md
       - "Choose toolbar buttons": customization/toolbar-configuration.md

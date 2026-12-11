@@ -14,7 +14,7 @@ Share usage summary is off by default. If you turn it on, Notevine sends your ta
 
 If you turn this on, Notevine sends:
 
-- Once: your tablet's manufacturer, model, processor, memory (RAM) and screen resolution.
+- Once, and again after an Android update: your tablet's manufacturer, model, processor, memory (RAM), screen resolution and Android version.
 - Each week you open a notebook: the features and file formats you used at least once that week.
 
 Notevine never sends your notes or notebook contents. It also never sends filenames, file paths or links. It never sends school or assistant details, account IDs, serial numbers or advertising IDs.

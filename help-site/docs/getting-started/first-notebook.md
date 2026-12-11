@@ -29,7 +29,7 @@ In Pages view with pages that scroll up and down, scroll to the end and tap **Ne
 ## Find it later
 
 Notebooks appear in the library. Use [folders](../notebooks/folders-and-notebooks.md) to group them.
-![The library home showing the Library, Recent, Favorites and Bin tabs with Biology 101, Chemistry and Lecture 4.](../help-img/library.webp)
+![The library home showing the Library, Recent, Favorites and Bin tabs with the Chemistry and History folders and the Notebook and Biology 101 notebooks.](../help-img/library.webp)
 
 ## Related topics
 

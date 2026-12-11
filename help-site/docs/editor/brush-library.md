@@ -25,7 +25,7 @@ Recent keeps your last eight selected presets. Favorites contains starred preset
 Tap a brush to select it. The name, live preview and colors stay at the top. The tabs at the bottom group the settings:
 
 - General: line style, Size and Opacity.
-- Pen: pressure, smoothing and tilt.
+- Pen: pressure, smoothing, tilt and Hold to straighten.
 - Shape: tip shape, nib, taper and spacing.
 - Texture: flow, grain and roughness.
 - Dynamics: color cycle, scatter, color jitter, speed thinning and paint load.

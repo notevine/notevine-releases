@@ -31,25 +31,25 @@ If the colors do not fit in the second row, swipe them sideways.
 
 For Pen and Highlighter in Simple layout, widths, colors and the Favorite brushes button stay visible. Line style, pressure sensitivity and color sampling sit under **Ink options**. A dot on **Ink options** means the line is dotted or dashed.
 
-To switch between Simple and Advanced, open Settings, then General, then Layout. You can also switch at the top of Customize toolbar.
+To switch between Simple and Advanced, open Settings, then Editor and toolbar, then Layout. You can also switch at the top of Customize toolbar.
 
 ## Toolbar and menu size
 
-1. Open Settings, then choose General.
-2. Under Size and position, choose Small, Medium or Large.
+1. Open Settings, then choose Editor and toolbar.
+2. Under Toolbar and menu size, choose Small, Medium or Large.
 
 Medium is the default. The size changes the toolbars and menus in a note. On a phone-sized screen, Medium and Large grow less than on a tablet.
 
 ## Main toolbar position
 
-1. Open Settings, then choose General.
-2. Under Size and position, choose Top, Bottom, Left or Right.
+1. Open Settings, then choose Editor and toolbar.
+2. Under Main toolbar position, choose Top, Bottom, Left or Right.
 
 Top is the default. The tools row always stays nearest to the edge you choose. Tool menus and the brush library open toward the canvas.
 
 ## Left-handed layout
 
-By default, the shortcuts and Layers toolbars are at the left, and zoom and the minimap are at the right. To swap them, turn on Left-handed layout in Settings > General, or choose Left hand in the first setup. A Layers side you chose stays. If the main toolbar is on the minimap's side, the minimap moves to the other corner.
+By default, the shortcuts and Layers toolbars are at the left, and zoom and the minimap are at the right. To swap them, choose Left hand under Writing hand in Settings > Editor and toolbar, or in the first setup. A Layers side you chose stays. If the main toolbar is on the minimap's side, the minimap moves to the other corner.
 
 Sidebars swap too, except in Settings. In the left-handed layout they are at the right, and the panes beside them are in reverse order. The brush library then shows brush settings, brushes, then categories.
 

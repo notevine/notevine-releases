@@ -35,7 +35,7 @@ Signing out of Canvas clears the saved feed from this device.
 ## Limits
 
 - Nothing is submitted to Canvas automatically. You upload and submit your work in Canvas yourself.
-- Canvas access depends on your school's setup. Check Canvas in Settings, under Tools, for the current status.
+- Canvas access depends on your school's setup. Check Canvas settings in Settings, under Extensions, for the current status.
 
 ## Related topics
 

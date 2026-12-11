@@ -18,7 +18,7 @@ Tap Files in the bottom shortcuts dock. Add a folder. Choose a location, then br
 
 ## What it offers
 
-File access depends on folder permission or device storage access. Use Files settings to manage access, sorting and hidden files.
+File access depends on folder permission or device storage access. Use Files settings to manage access, sorting and hidden files. You also find them in Settings, under Extensions, with the download folder.
 
 ## Limits
 

@@ -29,6 +29,8 @@ Folders group your notebooks, and you can move, rename or recolor them. Use them
 
 You can set a color or an emoji for a folder. Open the folder's menu and choose Customize folder.
 
+![The folder popup with the name, an emoji field and the color choices.](../help-img/folder-customize.webp)
+
 ## Limits
 
 - Moving a notebook moves its whole file.

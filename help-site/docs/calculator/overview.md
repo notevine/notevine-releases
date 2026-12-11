@@ -37,7 +37,7 @@ The keypad has menus for algebra, calculus, constants, units and more. To use th
 
 ## Calculator settings
 
-Open Settings, then Calculator. Choose the angle mode (degrees or radians), the number of digits, and how numbers are formatted.
+Open Settings, then Extensions, then Calculator settings. Choose the angle mode (degrees or radians), the number of digits, and how numbers are formatted.
 
 ## Limits
 

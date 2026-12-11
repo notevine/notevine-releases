@@ -22,7 +22,7 @@ The shape picker offers the available shape types. Use line style and ink settin
 
 ## Straighten a stroke
 
-Hold the pen still at the end of a freehand stroke to make it a straight line or a clean shape. Turn it on or off in Settings, Pen and touch.
+Hold the pen still at the end of a freehand stroke to make it a straight line or a clean shape. Turn it on or off for every brush in Settings, Pen and touch. To turn it off for one pen or highlighter, open that brush in the brush library and turn off Hold to straighten on the Pen tab.
 
 With a paint, pencil or creative brush, the shape keeps that brush's look.
 

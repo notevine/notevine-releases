@@ -74,7 +74,7 @@ Open the settings from the gear icon to hide built-in categories. Hidden categor
 
 ## Settings
 
-Open Settings, then Tools. Use Equation size or Figure scale and weight.
+Open Settings, then Extensions. Use Equation size or Symbol scale and weight.
 
 ## Related topics
 

@@ -8,7 +8,7 @@
 
 <a href="https://github.com/notevine/notevine-releases/releases"><b>Download Notevine</b></a>
 <br>
-<sub>Android 12 or newer, 64-bit ARM tablet, about 26 MB</sub>
+<sub>Android 12 or newer, 64-bit ARM tablet, about 27 MB</sub>
 <br>
 <a href="https://notevine.github.io/notevine-releases/">Help guide</a> &nbsp;&nbsp; <a href="https://github.com/notevine/notevine-releases/issues/new/choose">Report a bug or send an idea</a>
 <br>
@@ -30,21 +30,38 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="docs/images/library.webp" alt="Library with colored Chemistry and History folders and note cards that show a preview of their first page"><br>
+<b>A library you can scan</b><br>
+Note cards show a preview of the first page. Folders keep the color you give them, and Recent, Favorites and the Bin are one tap away.
+</td>
+<td width="50%" valign="top">
 <img src="docs/images/pages-vertical-stack.webp" alt="Photosynthesis and Light reactions stacked vertically in Pages view"><br>
 <b>Pages view</b><br>
 Read and write in page order with ruled, grid, dot, isometric, music, or blank paper and adjustable pattern opacity.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="docs/images/infinite-canvas-notebook-overview.webp" alt="The entire Biology 101 notebook in Infinite Canvas view, with six page clusters around the notebook title"><br>
 <b>Infinite canvas</b><br>
 Spread every page across one endless canvas with room to write between them, named clusters, and a minimap. Switch views any time.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="docs/images/split-panes.webp" alt="Two parts of the same Biology 101 notebook open side by side in split view"><br>
 <b>Split view</b><br>
 Open two notebooks side by side, or view two parts of the same notebook at once with live edits in both panes.
+</td>
+</tr>
+</table>
+
+## Writing
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/brush-library.webp" alt="Brush library with categories, live stroke preview, line style, size and opacity, and settings tabs"><br>
+<b>Brush library and real ink</b><br>
+Pens, pencils, markers, paint, and calligraphy brushes with pressure, taper, grain, true behind-ink highlighters, and a movable favorites bar.
 </td>
 <td width="50%" valign="top">
 <img src="docs/images/focus.webp" alt="Side-by-side comparison of the editor with Focus mode off and on"><br>
@@ -54,19 +71,19 @@ Start with the clean Simple preset or switch to Advanced. Tap the eye to hide si
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="docs/images/brush-library.webp" alt="Brush library with categories, live stroke preview, line style, size and opacity, and settings tabs"><br>
-<b>Brush library and real ink</b><br>
-Pens, pencils, markers, paint, and calligraphy brushes with pressure, taper, grain, true behind-ink highlighters, and a movable favorites bar.
-</td>
-<td width="50%" valign="top">
 <img src="docs/images/infinite-sections.webp" alt="The Cell layer on the infinite canvas, containing three Biology 101 pages"><br>
 <b>Document and ink layers</b><br>
 Group pages into document layers and keep writing separate on ink layers. Hide, lock, fade, or reorder layers from the Layers rail.
 </td>
+<td width="50%" valign="top">
+<img src="docs/images/add-tile.webp" alt="Equation database with built-in equations and an add equation tile"><br>
+<b>Equations and symbols</b><br>
+Insert editable equations and science figures from built-in libraries, or save your own drawings as reusable symbols.
+</td>
 </tr>
 </table>
 
-## Audio, video, and math
+## Media, math, and AI
 
 <table>
 <tr>
@@ -88,28 +105,23 @@ Add video files or links from YouTube, Vimeo, Dailymotion, Loom, Streamable, or 
 Floating calculator with exact fractions, algebra, calculus, unit conversion, and multi-function graphing you can insert into your notes.
 </td>
 <td width="50%" valign="top">
-<img src="docs/images/add-tile.webp" alt="Equation database with built-in equations and an add equation tile"><br>
-<b>Equations and symbols</b><br>
-Insert editable equations and science figures from built-in libraries, or save your own drawings as reusable symbols.
-</td>
-</tr>
-</table>
-
-## AI, imports, and school
-
-<table>
-<tr>
-<td width="33%" valign="top">
 <img src="docs/images/ai-sidebar.webp" alt="The ChatGPT tab open in the sidebar beside a handwritten page"><br>
 <b>AI assistant sidebar</b><br>
 Open ChatGPT, Claude, or Gemini beside your notes with your own account (no API keys). Pages are sent only when you tap Attach.
 </td>
-<td width="33%" valign="top">
+</tr>
+</table>
+
+## Imports and school
+
+<table>
+<tr>
+<td width="50%" valign="top">
 <img src="docs/images/migration-start.webp" alt="Import screen offering Goodnotes, Notability, Samsung Notes, Notewise, and OneNote"><br>
-<b>Import from other apps</b><br>
-Bring in notebooks from Goodnotes, Notability, Notewise, Samsung Notes, and OneNote, plus PDFs up to 5,000 pages.
+<b>Bring your notes and documents</b><br>
+Import notebooks from Goodnotes, Notability, Notewise, Samsung Notes, and OneNote. Open PDF, Word, and PowerPoint files, up to 5,000 pages, and write on them.
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <img src="docs/images/canvas-panel.webp" alt="Canvas panel showing upcoming work and recent announcements"><br>
 <b>Canvas LMS</b><br>
 Link a folder or notebook to a Canvas course to track upcoming assignments and announcements beside your notes.
@@ -158,21 +170,20 @@ Turn off **Check once a day** under **Settings, Help and about** to stop the dai
 
 ## Frequently Asked Questions
 
-**Is it free?** Yes. During public beta the app will remain free, with no ads or account requirements. Notevine will move to a OTP pricing model once it moves out of public beta.
+**Is it free?** Yes. During the public beta the app stays free, with no ads and no account. After the beta, Notevine will move to a one-time purchase.
 
-**Is it Open Source?** No, Notevine is not currently open source. I do intend on open sourcing the core once it moves out of public beta. 
+**Is it open source?** Not yet. I intend to open source the core after the public beta.
 
-**Will my notes survive an update?** Yes. Notes stay after updates and even after app deletion. 
+**Will my notes survive an update?** Yes. Install each update over the old version and your notes and settings stay.
+
+**What if I uninstall?** Uninstalling deletes Notevine's private storage. If you chose a notes folder during setup, the copies in that folder stay, and you can import them again.
 
 ## Future plans
 
-Drive Sync - Drive sync is currently working in alpha but is not currently in beta builds. It is currently read only. I am still polishing the implementation and also working on allowing write access as well. It will most likely release in beta 1.1
-
-Widgets - Widgets will build off current audio and video embedding support. I plan on expanding it to include 3d diagrams / graphs among others. Requests for this would be greatly appreciated. 
-
-Expanded Imports - Support for importing more formats
-
-Feature Requests - Implementation of user requested features
+- **Google Drive sync.** It works in alpha builds, read only for now. I am polishing it and adding write access. It will most likely ship in beta 1.1.
+- **Widgets.** Building on audio and video embedding, with 3D diagrams and graphs among others. Requests are welcome.
+- **More import formats.**
+- **Your feature requests.** [Send an idea](https://github.com/notevine/notevine-releases/issues/new/choose).
 
 ## Support Notevine
 
@@ -180,7 +191,7 @@ Notevine is a passion project of mine designed to be the best handwritten notes 
 
 ## Privacy and support
 
-Notevine has no account, no ads and no analytics. Read the [privacy policy](PRIVACY.md) for what leaves the tablet and when. For installing, backups and moving to a new tablet, read the [support guide](SUPPORT.md).
+Notevine has no account and no ads. It counts users anonymously, which you can turn off, and shares a usage summary only if you turn it on. Read the [privacy policy](PRIVACY.md) for what leaves the tablet and when. For installing, backups and moving to a new tablet, read the [support guide](SUPPORT.md).
 
 ## Feedback
 

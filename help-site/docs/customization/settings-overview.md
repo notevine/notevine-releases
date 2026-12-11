@@ -14,18 +14,19 @@ Settings holds the choices for the whole app, such as theme, toolbar, stylus, ca
 
 Settings has these groups:
 
-- General: theme, layout (Simple or Advanced), left-handed layout, show tool names, keep screen awake, tap vibration, and the toolbars: size, position and toolbar buttons. See [The toolbar](../editor/toolbar/index.md).
-- Pen and touch: finger drawing, undo and redo gestures, scribble erasing, the pen button, pressure sensitivity, shape straightening, and alignment guides. Advanced holds live ink and prediction. See [Stylus and touch gestures](../customization/stylus-and-gestures.md).
-- Library and files: library layout, sort order, storage, weekly tasks, starter pages, screenshots and the browser download folder.
-- Sync and backup: import and migration, and Cloud sync and backup in builds that include it.
-- Tools: Calculator, Canvas, AI assistants, Equation size, and Figure scale and weight.
+- General: theme, keep screen awake and tap vibration.
+- Editor and toolbar: layout (Simple or Advanced), writing hand, layers rail side, toolbar and menu size, main toolbar position, show tool names, and toolbar buttons. See [The toolbar](../editor/toolbar/index.md).
+- Pen and touch: finger drawing, pressure sensitivity, strict palm rejection, shape straightening, undo and redo gestures, scribble erasing, the pen button, the pen hover circle and alignment guides. Advanced holds live ink and prediction. See [Stylus and touch gestures](../customization/stylus-and-gestures.md).
+- Library and files: weekly tasks on Home, starter pages for imports, and screenshots.
+- Import and restore: bring notebooks over from another app. Builds with cloud sync call this group Sync and backup.
+- Extensions: settings for Calculator, Canvas, Files, the equation and symbol libraries, the sidebar and AI assistants.
 - What's new: the changes in each version.
 - Support Notevine: how to leave a tip on Ko-fi. Tips unlock nothing. This group is not in store builds.
 - Help and about: help and tours, Notevine Community on Discord, feedback, privacy and usage sharing, and the version. Diagnostics, licenses and Restore default settings are under Advanced.
 
 A row with a down arrow opens below itself. Tap it again to close it. A row with a right arrow opens its own screen.
 
-![General settings with Simple selected under Layout. Theme, Layers rail and Diagnostics are also visible.](../help-img/settings.webp)
+![Settings with the group list on the left and General open, showing the theme pictures, keep screen awake and tap vibration.](../help-img/settings.webp)
 
 ## Find a setting
 
