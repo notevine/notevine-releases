@@ -1,5 +1,34 @@
 # Changelog
 
+## Beta 0.2.2
+
+_Sticky notes you can write on, lighter live ink and better search, 2026-12-13_
+
+### New
+- Write on a sticky note with the pen. Tap with the pen to start writing, or tap with a finger to type.
+- Tap the button in a sticky note's top corner to fold it into a small tab. Tap the tab to open it again. The button is on the side away from your writing hand.
+- Start erasing on a sticky note to erase only the writing on it. Start erasing off the note to erase the whole note.
+- In a PDF export, each folded note is also a comment that any PDF reader can open.
+- Export can show every sticky note open.
+- Search has an Images filter for text found in pictures.
+- Search finds part of a word, so "ology" finds "biology".
+- Hold a button on the selection toolbar to see its name.
+
+### Improved
+- Live ink redraws only the part of the screen that changed, so writing takes far less graphics work.
+- Search finds handwriting inside folded sticky notes.
+- Searching a notebook's name no longer lists every line inside that notebook.
+- Handwriting search also checks the recognizer's next-best readings, so a slightly misread word is still found.
+- Handwriting or picture text that fails to read is tried again instead of being skipped.
+- The search panel matches the current design.
+- Scrolling up and down a page no longer drifts sideways. A scroll that starts sideways stays sideways.
+- New layer, new page, Duplicate and toolbar settings have their own clearer icons.
+- Buttons in popups and the brush bar respond when a pen or mouse hovers over them.
+
+### Fixed
+- A picture dragged in from another app now goes onto the current layer where you drop it, instead of a new layer.
+- Search results show a notebook's new name after you rename it.
+
 ## Beta 0.2.1
 
 _Smoother zoom, a new Settings and refreshed library cards, 2026-12-10_
