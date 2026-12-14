@@ -1,0 +1,76 @@
+name: Update existing Discord release announcements
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  update:
+    if: ${{ github.repository == 'notevine/notevine-releases' && !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Edit existing release announcements
+        env:
+          DISCORD_RELEASE_WEBHOOK_URL: ${{ secrets.DISCORD_RELEASE_WEBHOOK_URL }}
+        shell: python
+        run: |
+          import json
+          import os
+          from urllib.error import HTTPError, URLError
+          from urllib.request import Request, urlopen
+
+          webhook = os.environ.get("DISCORD_RELEASE_WEBHOOK_URL", "").rstrip("/")
+          if not webhook:
+              raise SystemExit("The release webhook secret is missing.")
+          messages = {
+              "v0.1.1": "1579012940085071883",
+              "v0.2.0": "1580095414823292949",
+              "v0.2.1": "1580740084993622077",
+              "v0.2.2": "1581574980737564785",
+          }
+          headers = {"User-Agent": "NotevineReleaseAnnouncer (https://github.com/notevine/notevine-releases, 1.0)"}
+
+          def request_json(url, method="GET", payload=None):
+              request_headers = {**headers, "Accept": "application/json"}
+              data = None
+              if payload is not None:
+                  request_headers["Content-Type"] = "application/json"
+                  data = json.dumps(payload).encode("utf-8")
+              try:
+                  with urlopen(Request(url, data=data, headers=request_headers, method=method), timeout=20) as response:
+                      return json.load(response)
+              except HTTPError as error:
+                  raise SystemExit(f"Request failed with HTTP {error.code}.") from None
+              except (URLError, OSError, ValueError):
+                  raise SystemExit("Request failed or returned invalid data.") from None
+
+          updates = []
+          for tag, message_id in messages.items():
+              release = request_json("https://api.github.com/repos/notevine/notevine-releases/releases/tags/" + tag)
+              release_url = "https://github.com/notevine/notevine-releases/releases/tag/" + tag
+              if release.get("html_url") != release_url or release.get("draft"):
+                  raise SystemExit(f"Unexpected release data for {tag}.")
+              message_url = webhook + "/messages/" + message_id
+              message = request_json(message_url)
+              if not any(embed.get("url") == release_url for embed in message.get("embeds", [])):
+                  raise SystemExit(f"Existing message does not match {tag}.")
+              notes = (release.get("body") or "").strip() or "Release notes are available on GitHub."
+              suffix = "\n\n[Full changelog](" + release_url + ")"
+              if len(notes) + len(suffix) > 4096:
+                  notes = notes[:4096 - len(suffix) - 1].rstrip() + "…"
+              payload = {"embeds": [{
+                  "title": ("Notevine beta " if release["prerelease"] else "Notevine ") + tag,
+                  "url": release_url,
+                  "description": notes + suffix,
+                  "color": 0x0166FE,
+              }], "allowed_mentions": {"parse": []}}
+              updates.append((tag, message_url, payload))
+
+          for tag, message_url, payload in updates:
+              edited = request_json(message_url, "PATCH", payload)
+              if edited.get("embeds", [{}])[0].get("description") != payload["embeds"][0]["description"]:
+                  raise SystemExit(f"Could not verify the edited message for {tag}.")
+              print(f"Updated and verified {tag}.")
+
