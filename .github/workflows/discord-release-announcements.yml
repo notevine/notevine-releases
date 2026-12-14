@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - name: Post the public release link to Discord
+      - name: Post the public release notes to Discord
         env:
           DISCORD_RELEASE_WEBHOOK_URL: ${{ secrets.DISCORD_RELEASE_WEBHOOK_URL }}
         shell: python
@@ -33,11 +33,18 @@ jobs:
           if not release_url.startswith("https://github.com/notevine/notevine-releases/releases/tag/"):
               raise SystemExit("Expected a release URL from notevine/notevine-releases.")
 
+          version = release["tag_name"][:128]
+          title = ("Notevine beta " if release["prerelease"] else "Notevine ") + version
+          notes = (release.get("body") or "").strip() or "Release notes are available on GitHub."
+          suffix = "\n\n[Full changelog](" + release_url + ")"
+          if len(notes) + len(suffix) > 4096:
+              notes = notes[:4096 - len(suffix) - 1].rstrip() + "…"
+
           payload = {
               "embeds": [{
-                  "title": "Notevine beta release" if release["prerelease"] else "Notevine release",
+                  "title": title,
                   "url": release_url,
-                  "description": "Version " + release["tag_name"][:128],
+                  "description": notes + suffix,
                   "color": 0x0166FE,
               }],
               "allowed_mentions": {"parse": []},
@@ -59,3 +66,4 @@ jobs:
               raise SystemExit(f"Discord returned HTTP {error.code}.") from None
           except (URLError, OSError):
               raise SystemExit("Could not reach Discord.") from None
+
