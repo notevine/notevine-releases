@@ -1,5 +1,35 @@
 # Changelog
 
+## Beta 0.2.3
+
+_A new page setup, planners and Cornell notes, and chemistry figures, 2026-12-14_
+
+### New
+- Page setup has templates: Cornell notes, to-do, meeting notes, daily, weekly and monthly planners, and handwriting practice.
+- Page setup has graph paper with a heavier line every fifth square, and hexagon paper.
+- Swipe the paper choices to see the second page, or tap a dot under them.
+- Hold a paper or template and drag it to change the order. The first page keeps the ones you use most.
+- Chemistry figures: a periodic table, element tiles, isotopes, electron shells, s, p and d orbitals, and an Aufbau diagram.
+- Chemistry figures: Kekulé benzene, a volumetric flask and a separatory funnel.
+- Drag to fill shows the color spreading out from where you drop it.
+
+### Improved
+- Customize toolbar has a cleaner layout with a header switch for Tools and Colors, immediate drag-to-reorder handles, larger touch targets, and Reset to default on both tabs.
+- The zoom box strip matches the rest of the app, with a header bar for 2x, 3x and 4x zoom, Back, Forward, Next line and Done.
+- Drag the zoom box or its top tab on the page, or tap with the pen to glide it there. A shaded band at the right edge shows where it steps forward.
+- Page setup is calmer and easier to read. Paper and line colors share one row, and line colors show only for papers with lines.
+- Page setup keeps the same size when you change the paper or the orientation.
+- Scale writing to fit scales evenly and centers your writing instead of stretching it when you change orientation.
+- Templates draw the same in the editor, in page previews and in exports.
+- Older versions of the app show the new papers as plain ruled or grid paper.
+- Some chemistry figures are redrawn to be clearer.
+
+### Fixed
+- A lasso around writing on a picture now takes only the writing. Circle most of the picture to take the picture too.
+- Moving a picture under writing now keeps the writing on top while you drag.
+- Drag to fill fills the whole inside of a ring, not only part of it.
+- Drag to fill reaches into sharp corners, such as the tips of a thin triangle.
+
 ## Beta 0.2.2
 
 _Sticky notes you can write on, lighter live ink and better search, 2026-12-13_
