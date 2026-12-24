@@ -1,0 +1,109 @@
+name: Update existing Discord release announcements
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  update:
+    if: ${{ github.repository == 'notevine/notevine-releases' && !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Edit existing release announcements
+        env:
+          DISCORD_RELEASE_WEBHOOK_URL: ${{ secrets.DISCORD_RELEASE_WEBHOOK_URL }}
+        shell: python
+        run: |
+          import json
+          import os
+          import re
+          from urllib.error import HTTPError, URLError
+          from urllib.request import Request, urlopen
+
+          webhook = os.environ.get("DISCORD_RELEASE_WEBHOOK_URL", "").rstrip("/")
+          if not webhook:
+              raise SystemExit("The release webhook secret is missing.")
+          messages = {"v0.3.0": "1585492272538198118"}
+          headers = {"User-Agent": "NotevineReleaseAnnouncer (https://github.com/notevine/notevine-releases, 1.0)"}
+
+          def request_json(url, method="GET", payload=None):
+              request_headers = {**headers, "Accept": "application/json"}
+              data = None
+              if payload is not None:
+                  request_headers["Content-Type"] = "application/json"
+                  data = json.dumps(payload).encode("utf-8")
+              try:
+                  with urlopen(Request(url, data=data, headers=request_headers, method=method), timeout=20) as response:
+                      return json.load(response)
+              except HTTPError as error:
+                  raise SystemExit(f"Request failed with HTTP {error.code}.") from None
+              except (URLError, OSError, ValueError):
+                  raise SystemExit("Request failed or returned invalid data.") from None
+
+          updates = []
+          for tag, message_id in messages.items():
+              release = request_json("https://api.github.com/repos/notevine/notevine-releases/releases/tags/" + tag)
+              release_url = "https://github.com/notevine/notevine-releases/releases/tag/" + tag
+              if release.get("html_url") != release_url or release.get("draft"):
+                  raise SystemExit(f"Unexpected release data for {tag}.")
+              message_url = webhook + "/messages/" + message_id
+              message = request_json(message_url)
+              if not any(embed.get("url") == release_url for embed in message.get("embeds", [])):
+                  raise SystemExit(f"Existing message does not match {tag}.")
+              notes = (release.get("body") or "").strip()
+              sections = {}
+              section = None
+              for line in notes.splitlines():
+                  heading = re.match(r"^#{1,6}\s+(.+?)\s*#*\s*$", line)
+                  if heading:
+                      name = heading.group(1).strip().strip("*_").lower()
+                      section = name if name in ("new", "improved", "fixed") else None
+                      if section:
+                          sections.setdefault(section, [])
+                  elif section and re.match(r"^\s*[-*+]\s+", line):
+                      sections[section].append(line.strip())
+                  elif section and line.startswith("  ") and sections[section]:
+                      sections[section][-1] += " " + line.strip()
+    
+              highlights = []
+              shown = 0
+              total = sum(len(items) for items in sections.values())
+              for name in ("new", "improved", "fixed"):
+                  items = sections.get(name, [])
+                  if not items:
+                      continue
+                  selected = []
+                  for item in items:
+                      if len(selected) == 4:
+                          break
+                      if len("\n".join(selected + [item])) > 1000:
+                          continue
+                      selected.append(item)
+                  if selected:
+                      shown += len(selected)
+                      highlights.append("**" + name.title() + "**\n" + "\n".join(selected))
+                  else:
+                      highlights.append("**" + name.title() + "**\nSee the full changelog.")
+              omitted = total - shown
+              if omitted:
+                  highlights.append(f"Plus {omitted} more {'change' if omitted == 1 else 'changes'}.")
+              if not highlights:
+                  highlights.append("Release notes are available on GitHub.")
+              highlights.append("[Full changelog](" + release_url + ")")
+              description = "\n\n".join(highlights)
+              payload = {"embeds": [{
+                  "title": ("Notevine beta " if release["prerelease"] else "Notevine ") + tag,
+                  "url": release_url,
+                  "description": description,
+                  "color": 0x0166FE,
+              }], "allowed_mentions": {"parse": []}}
+              updates.append((tag, message_url, payload))
+
+          for tag, message_url, payload in updates:
+              edited = request_json(message_url, "PATCH", payload)
+              if edited.get("embeds", [{}])[0].get("description") != payload["embeds"][0]["description"]:
+                  raise SystemExit(f"Could not verify the edited message for {tag}.")
+              print(f"Updated and verified {tag}.")
+
