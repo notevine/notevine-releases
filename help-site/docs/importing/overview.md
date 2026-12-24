@@ -35,6 +35,25 @@ The whole import is one undo step. Undo removes it, and Redo brings it back.
 
 Tap Scan document to use the camera-based scanner. Google Play services may download a small component the first time you scan.
 
+## Paper color of imported pages
+
+Show PDF, Word and PowerPoint pages on sepia, dark or black paper, or on any color.
+
+1. Open the notebook menu.
+2. Under Imported pages, choose a paper. Custom opens the color picker.
+
+The choice applies to every notebook. It is also in Settings, under Appearance. It only changes how pages look: files and exports keep their own colors. Ink keeps its color too, so use light ink on dark paper.
+
+## Invert the pictures on dark paper
+
+Pictures keep their own colors at first, also inside a PDF. A notebook with many graphs and figures can look better when they change with the page.
+
+1. Choose a paper color for the pages.
+2. Open the notebook menu.
+3. Turn on Invert images. On light paper the switch is Tint images.
+
+White turns into the paper color, and dark lines turn light. The switch belongs to this notebook only, and it is there only when a picture is on colored paper. In a PDF, a chart that is drawn as lines and text changes with the page, and so does a scanned page.
+
 ## Imported documents
 
 Word and PowerPoint files become editable text and shapes, not pictures. Layout is approximate. If something cannot be converted, Notevine records it in the import notes.

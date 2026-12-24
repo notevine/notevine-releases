@@ -12,16 +12,16 @@ Add a video file or a web video link to a page and trim it. Tap a video to play 
 
 ## Add a video file
 
-1. Tap Video in the toolbar.
-2. Tap Add video file in the bar.
+1. Tap Widgets in the toolbar. If it isn't there, tap Insert, then Widgets.
+2. Tap Video file in the second row.
 3. Choose a video file. The video popup opens under the toolbar.
 4. Trim the video if you want, then tap Insert.
 
 ## Add a video link
 
-1. Tap Video in the toolbar.
-2. Tap Add video link in the bar. The video popup opens under the toolbar.
-3. Pick a source on the left, then paste the address. YouTube, Vimeo, Dailymotion, Loom, Streamable and TED work.
+1. Tap Widgets in the toolbar.
+2. Tap Video link in the second row. The video popup opens under the toolbar.
+3. Paste the link. YouTube, Vimeo, Dailymotion, Loom, Streamable and TED work.
 4. Check the preview, then tap Insert.
 
 If you copied a supported video link, Notevine fills it in for you.
@@ -47,11 +47,11 @@ On the page, the video starts at the left handle and pauses at the right handle.
 
 ![A video card on the infinite canvas next to a page of notes, with the play button in the middle.](../help-img/video-card.webp)
 
-Tap a video to play it on the page. Tap it again to pause.
+Tap a video to play it on the page. Tap it again to pause. After three minutes on pause it closes, and the next tap goes on from the same place.
 
 Tap with your finger to play. With a pen, press the video to select it, then tap Play in the selection menu.
 
-Tap the video to show the controls. A hovering pen or mouse also shows them. The controls hide 2.5 seconds after your last touch while the video plays.
+Tap the video to show the controls. A hovering pen or mouse also shows them.
 
 Local video and YouTube show a control bar. Use it to play or pause, move through the video, go full screen, open the video, or close the player. Vimeo keeps its own controls. Notevine adds a small bar at the top.
 
@@ -61,13 +61,27 @@ Tap Float the player in the control bar. The video moves to a small window that 
 
 ## Full screen
 
-Tap Full screen in the control bar to fill the editor with the video. Tap Exit full screen to return to the page.
+Tap Full screen in the control bar. Tap Exit full screen to return to the page.
+
+## Make it small
+
+Tap the minus in the corner of the video. It becomes a small card with its picture and title. Tap the card to bring the video back.
+
+## Delete it
+
+Tap More in the control bar, then Delete.
 
 ## Web videos
 
-To watch a web video outside Notevine, tap Open in YouTube or Open in browser. Notevine asks before it opens the address.
+To watch a web video outside Notevine, tap More, then Open in YouTube or Open in browser. Notevine asks before it opens the address.
 
 If a YouTube video cannot play here, the player shows "This video can't play here." Tap Open in YouTube to watch it outside Notevine.
+
+## Chapters
+
+Tap Chapters in the control bar to open the chapter list. Tap Add to save the current time as a chapter.
+
+Tap a chapter to jump there. Use Rename or Delete on a row to change or remove it. Chapters outside the trim stay disabled until you restore that part.
 
 ## Related topics
 

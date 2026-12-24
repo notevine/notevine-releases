@@ -42,7 +42,7 @@ Picture PDF for large canvases is off by default. It sits under More options whe
 
 Entire canvas and Section exports leave a blank margin around the content. The margin is 4 percent of the longer side. It is never less than 24 points on each side.
 
-From Pages view, Export selects your current bookmark section, and starts the preview strip there. Other pages stay available. Without bookmarks, every page starts selected.
+Every page starts selected. In Pages view of a notebook with bookmarks, tap This section to select only the bookmark section that you are in.
 
 Hidden layers and hidden sections are left out. Locked content that is visible is included.
 

@@ -30,7 +30,7 @@ Close the library and open it again. Notevine reads the folder again and updates
 
 ## Still missing?
 
-Copy the file out of your device's file browser to see whether it is there. If you have a backup, see Backups.
+Copy the file out of your device's file browser to see whether it is there. If you have a copy in your storage folder, see [Storage](../getting-started/storage.md).
 
 ## Related topics
 

@@ -13,7 +13,7 @@ The calculator solves math while you write, with exact fractions, algebra, calcu
 ## Open the calculator
 
 Tap Calculator in the bottom shortcuts dock. The calculator opens as a panel over the notebook.
-![The calculator panel open over a notebook, with the entry line and keypad.](../help-img/calculator-notebook.webp)
+![The calculator open over a notebook, with a finished calculation, the entry line and the keypad.](../help-img/calculator-notebook.webp)
 
 ## Type and calculate
 

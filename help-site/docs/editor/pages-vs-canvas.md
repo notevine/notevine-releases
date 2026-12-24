@@ -30,14 +30,16 @@ Infinite canvas view puts every page on one large surface. Use it for brainstorm
 The page count next to the zoom level counts pages on screen. A page counts only when a good part of it is visible. Tap the page count to go to a page: drag the slider, or type a page number.
 ![Two sample pages on the infinite canvas.](../help-img/canvas-view.webp)
 
+With a mouse or touchpad, scroll to move. Hold Ctrl and scroll to zoom. Page Up and Page Down move about one screen. Home and End go to the first and last page.
+
 ## Canvas and Arrange
 
 In infinite canvas view, open the notebook menu. It has two entries:
 
-- Canvas: the canvas color, the pattern and its opacity, Lock zoom, Lock rotation and Navigate. Each change applies at once. The color and opacity apply to every notebook.
+- Canvas: the canvas color, the pattern and its opacity, Lock zoom, Lock rotation and Saved views. Each change applies at once. The color and opacity apply to every notebook.
 - Arrange: choose a layout and tap Apply arrangement. More options holds the scope and the gaps.
 
-![The Canvas panel with the canvas color, the pattern and its opacity, the locks and Navigate.](../help-img/view-settings.webp)
+![The Canvas panel with the canvas color, the pattern and its opacity, the locks and Saved views.](../help-img/view-settings.webp)
 
 For the canvas color and pattern, see [paper types](../pages-canvas/paper-types.md).
 
@@ -47,15 +49,15 @@ Tap the zoom level to fit your content. In Pages view, it fits the page. Fit wid
 
 When you zoom far out, Notevine draws each area from a saved picture instead of every stroke. Zooming and panning stay smooth.
 
-![The entire Biology 101 notebook zoomed out on the infinite canvas, with six page clusters around the notebook title.](../help-img/infinite-canvas-notebook-overview.webp)
+![The entire Biology 101 notebook zoomed out on the infinite canvas, with seven page clusters around the notebook title.](../help-img/infinite-canvas-notebook-overview.webp)
 
 Pages can look soft for a moment after a fast zoom.
 
 ## Minimap
 
-The minimap is a small overview of the infinite canvas. It stays on the left side, directly above the bottom-left toolbar. Use Find section or bookmark in the minimap to jump to a section or bookmark.
+The minimap is a small overview of the infinite canvas. It sits directly above the zoom controls. Use Find section or bookmark in the minimap to jump to a section or bookmark.
 
-![The minimap above the bottom-left toolbar on the infinite canvas.](../help-img/minimap-left.webp)
+![The minimap above the zoom controls on the infinite canvas.](../help-img/minimap.webp)
 
 1. The minimap shows the whole canvas. Pages and pictures show as boxes. Tap or drag it to move the view.
 
@@ -67,7 +69,13 @@ Turn the view with two fingers. The view snaps to 30 degree angles: 0, 30, 60 an
 
 ## Saved views
 
-Open Navigate from Canvas. In Pages view, it is in the notebook menu, above View. Name the current view and tap Save. Tap its name to return to that mode, position and zoom. Infinite views also keep rotation. Saved Pages views keep the page and reading position after earlier pages move. Delete a saved view with the delete action beside its name.
+A saved view brings you back to one spot on the canvas, at the same zoom and rotation.
+
+1. In infinite canvas view, open the notebook menu and tap Canvas.
+2. Tap Saved views.
+3. Name the view and tap Save.
+
+Tap a name to go back to that view. To delete one, tap the bin beside its name.
 
 Each notebook can have 12 saved views. Names can be up to 48 characters. Views stay on this device and never change your notes or Undo history.
 

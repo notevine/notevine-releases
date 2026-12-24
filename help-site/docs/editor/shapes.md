@@ -10,7 +10,7 @@ description: "Draw a line, shape or connector, then choose its type and style. F
 Draw a line, shape or connector, then choose its type and style. Fill closed areas and measure your drawing.
 { .nv-summary }
 
-![Shapes tool selected with shape and line controls in the toolbar.](../help-img/tool-shapes.webp)
+![Shapes tool selected with shape and line controls in the toolbar, above a carbon cycle diagram.](../help-img/tool-shapes.webp)
 
 ## Use it
 
@@ -22,7 +22,7 @@ The shape picker offers the available shape types. Use line style and ink settin
 
 ## Straighten a stroke
 
-Hold the pen still at the end of a freehand stroke to make it a straight line or a clean shape. Turn it on or off for every brush in Settings, Pen and touch. To turn it off for one pen or highlighter, open that brush in the brush library and turn off Hold to straighten on the Pen tab.
+Hold the pen still at the end of a freehand stroke to make it a straight line or a clean shape. Keep the pen down and move it to set where a line ends or how large a shape is, then lift. A straight line shows a dot at each end for a moment: drag one to move that end. Undo gives your own stroke back. Turn it on or off for every brush in Settings, Pen and touch. To turn it off for one pen or highlighter, open that brush in the brush library and turn off Hold to straighten on the Pen tab.
 
 With a paint, pencil or creative brush, the shape keeps that brush's look.
 
@@ -30,7 +30,7 @@ A closed shape can overshoot where its ends meet, and its corners can be rounded
 
 ## Fill an area with color
 
-Drag a color swatch from the palette into an enclosed area. The area fills with that color.
+Drag a color swatch from the palette into an enclosed area. The color spreads out from where you drop it and fills the area, sharp corners included.
 
 To change one part of a filled area, follow these steps:
 

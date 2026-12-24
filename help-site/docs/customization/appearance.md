@@ -13,15 +13,17 @@ Notevine can use a light or dark look, or follow your device's setting. The them
 ## Choose a theme
 
 1. Open Settings.
-2. Under Appearance, choose Follow System, Light or Dark.
+2. Under Appearance, choose Follow system, Light or Dark.
 
-## Follow System
+## Follow system
 
-With Follow System, Notevine switches between light and dark when your device does.
+With Follow system, Notevine switches between light and dark when your device does.
 
 ## What the theme changes
 
 The theme changes the app's panels, buttons and text. It does not change the colors of your ink, shapes or exported files.
+
+To read PDF, Word and PowerPoint pages on dark paper, choose a color under Imported pages in the same part of Settings.
 
 ## Related topics
 

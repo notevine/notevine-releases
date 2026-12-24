@@ -16,20 +16,20 @@ Add page sits next to Home. Search opens below its button. In a narrow window, t
 ![The Simple toolbar with Undo and Redo at callout 1, the tools and Insert at 2, and Customize toolbar at 3.](../../help-img/toolbar.webp)
 
 1. Hold Undo or Redo to step quickly through your changes.
-2. Tap a tool to use it. Hold it to see its name. For names on pen hover, turn on **Show tool names** in General settings.
+2. Tap a tool to use it. Hold it to see its name. Buttons in widgets do the same. For names on pen hover, turn on **Show tool names** in General settings.
 3. Tap Customize toolbar to [choose toolbar buttons](../../customization/toolbar-configuration.md).
 
 ## Simple and Advanced layout
 
-![Simple groups extra tools under Insert and Ink options. Advanced shows more tools directly on both toolbar rows.](../../help-img/toolbar-layout-comparison.webp)
+![Simple groups extra tools under Insert. Advanced shows more tools directly on both toolbar rows.](../../help-img/toolbar-layout-comparison.webp)
 
-Simple is the default. The stacked cards button opens **Insert**, where tools are grouped under Content and Drawing aids. Image starts pinned. Tap an item to use it. Hold an item to open its options. Tap its pin to add or remove it from the toolbar.
+Simple is the default. The stacked cards button opens **Insert**, where tools are grouped under Content and Drawing aids. Image, Audio and Widgets start pinned. Tap an item to use it. Hold an item to open its options. Tap its pin to add or remove it from the toolbar.
 
 ![The Insert menu groups content and drawing aids, with a pin on each item.](../../help-img/insert-menu.webp)
 
 If the colors do not fit in the second row, swipe them sideways.
 
-For Pen and Highlighter in Simple layout, widths, colors and the Favorite brushes button stay visible. Line style, pressure sensitivity and color sampling sit under **Ink options**. A dot on **Ink options** means the line is dotted or dashed.
+For Pen and Highlighter, the star shows your favorite brushes. **Ink options** beside it has the line style, pressure sensitivity and the **Eyedropper**. Its picture shows the line style you use.
 
 To switch between Simple and Advanced, open Settings, then Editor and toolbar, then Layout. You can also switch at the top of Customize toolbar.
 
@@ -57,11 +57,16 @@ Sidebars swap too, except in Settings. In the left-handed layout they are at the
 
 ## Extract a color
 
-Color tools have an eyedropper and a temporary color slot. In Advanced layout, they sit at the right of the second toolbar row. In Simple layout, only Pen and Highlighter have them, under **Ink options** in the second row. Tap the eyedropper, then drag over visible content in Notevine. The magnifier shows the sampled color above and the previous color below. Release to apply the color. Press Back to cancel.
+Every tool with colors has a plus button after its colors.
 
-The temporary swatch keeps the extracted color for 30 seconds. It works across color tools. Tap it to apply that color again. When it expires, it returns to a dashed circle. The tool keeps its chosen color.
+1. Tap the plus. The color picker opens.
+2. Tap the eyedropper beside **Done**.
+3. Drag over the page. The magnifier shows the new color above and the old color below. Release to take it.
+4. Tap **Done**. The color joins the tool's colors.
 
-The extractor samples only the Notevine window, including the reference panel.
+For pens and highlighters, **Eyedropper** in Ink options does the same in fewer taps. The pen takes the color at once. The color also shows after the tool's colors in a dashed circle for 30 seconds. To keep it, tap the plus and then **Done**.
+
+The eyedropper reads only the Notevine window, including the reference panel.
 
 ## Related topics
 

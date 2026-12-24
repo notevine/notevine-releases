@@ -7,7 +7,7 @@ Notevine is a note-taking app. Your notebooks belong to you. The app has no acco
 ## What stays on your tablet
 
 - **Notebooks, recordings, images and settings.** They are stored in Notevine's private storage. If you choose a folder during setup, Notevine also saves a copy of each notebook there.
-- **Handwriting search.** Recognition runs on the tablet. The recognition model is downloaded from Google once, when you turn it on.
+- **Handwriting search.** Recognition runs on the tablet. The recognition model is downloaded from Google once, when you turn it on. Notevine reads text and handwriting with Google's ML Kit. ML Kit sends Google technical data, such as the tablet model, Android version, app version, a per-installation identifier, speed and error codes. It does not send your notes, pictures or the text it finds.
 - **Microphone.** Notevine uses the microphone while you record audio, and when you use voice input on an AI assistant website in the sidebar. Recordings stay on the tablet unless you share them. Voice input goes to that assistant's service, as described below.
 - **Pictures for AI assistants.** A picture prepared for ChatGPT, Claude or Gemini stays in a private app folder. Notevine keeps one picture at a time, for one provider. It deletes the picture when you remove it, attach it, change provider, after 10 minutes and at the next app start.
 - **Diagnostics.** Notevine keeps a small log of crashes and slow moments on the tablet. It holds no notebook content. You can save it as a file from Settings, and it leaves the tablet only if you attach it to a report. Read it before you attach it.
@@ -21,6 +21,8 @@ Each of these is optional, except the daily update check and the user count, whi
 | Canvas LMS | Notevine connects to your school's Canvas site with the access you give it. Your Canvas token is stored encrypted on the tablet. |
 | AI assistants in the sidebar | Notevine sends a picture only when you tap Attach or Use, or when you drop a file from the Files panel onto the sidebar. A picture can show your notes. It goes to the ChatGPT, Claude or Gemini website you chose, under that service's own privacy policy. What you type or say on that website goes to that service. |
 | Web videos | When you add or play a YouTube, Vimeo, Dailymotion, Loom, Streamable or TED video, the tablet loads it from that service. YouTube videos use the privacy-enhanced youtube-nocookie.com player. |
+| Websites | When you add or open a website in a notebook, the tablet loads that site, as a browser does. The site sees your IP address and can set cookies, which Notevine keeps apart from other sites you use in the app. Words you type instead of an address go to DuckDuckGo. You can clear website data in Settings. |
+| 3D model search | When you type a name in the 3D model search, Notevine sends that text to PubChem, a public US chemistry database, to find molecules. A word read from your handwriting is sent only when you tap Search PubChem. Imported models stay on the tablet. |
 | Document scanner | Scanning uses Google Play services on the tablet. |
 | Update check | Once a day, Notevine reads a small public file from GitHub to see if a newer version exists. GitHub receives your IP address and the app version, as with any web request. You can turn this off in Settings, Help and about. Updates download from GitHub only when you tap Download. |
 | User count | On by default. Notevine sends the app version and the week date once per install and once per week in which you open the app, so I can count users. See User count below. |

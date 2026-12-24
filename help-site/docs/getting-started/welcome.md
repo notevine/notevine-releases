@@ -14,7 +14,7 @@ Notevine is an app for writing and drawing by hand on a tablet. It works offline
 
 Notevine is a handwriting notebook. You write with a stylus or your finger. You can also add typed text, shapes, pictures and PDF pages.
 
-![The Biology 101 notebook open on Notevine's infinite canvas, arranged in six clusters.](../help-img/notevine-notebook-overview.webp)
+![The Biology 101 notebook open on Notevine's infinite canvas, arranged in seven clusters.](../help-img/notevine-notebook-overview.webp)
 
 ## What you need
 

@@ -30,6 +30,9 @@ nav:
           - "Select":
               - editor/select/index.md
               - "Links": editor/links.md
+              - "Websites on a page": editor/websites.md
+              - "Code blocks": editor/code.md
+              - "3D models": editor/models.md
           - "Shapes": editor/shapes.md
           - "Sticker": editor/sticker.md
           - "Sticky note": editor/sticky-note.md

@@ -33,7 +33,7 @@ Each assistant tab shows two buttons under the tabs.
 3. The strip shows the picture and the provider's name. Tap the picture to see it at full size, as it will be sent. Tap Attach to hand it over.
 4. The strip then says it was handed over. If the picture is not there, tap Not there?. Then tap the provider's own attach button. Notevine asks if you want to use this picture.
 
-![The strip under the tabs at callout 1, with page 1 ready for ChatGPT and the Attach button.](../help-img/sidebar-share.webp)
+![The strip under the tabs at callout 1, with page 10 ready for ChatGPT and the Attach button.](../help-img/sidebar-share.webp)
 
 Nothing is sent until you tap Attach, or Use when the provider's attach button asks. You still press send on the provider's website.
 

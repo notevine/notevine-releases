@@ -18,7 +18,7 @@ Open Settings and choose Pen and touch. You can change these:
 - Strict palm rejection: ignore single-finger canvas gestures after using the stylus; two-finger pan and zoom still work.
 - Undo and redo gestures: two fingers tap to undo, and three fingers tap to redo.
 - Pressure sensitivity (all brushes): turn pressure sensitivity on or off for all brushes.
-- Shape straightening: hold the pen still at the end of a stroke to make it a straight line.
+- Shape straightening: hold the pen still at the end of a stroke to make it a straight line. Move the pen before you lift it to set where the line ends.
 - Pen hover circle: show the tool size under the pen before it touches. On Samsung tablets it is off at first, because they show their own pointer. The circle hides while you write and returns shortly after your last touch.
 - Scribble erasing: scribble back and forth over ink to erase it.
 - Alignment guides: show guides that help you line up objects.
@@ -26,7 +26,7 @@ Open Settings and choose Pen and touch. You can change these:
 - Pen prediction: choose how far the ink line reaches ahead of the pen. It is under Advanced. See below.
 - Pen button: choose Pen, Highlighter or Eraser.
 - Button behavior: with **Hold to use**, hold the button while you write to use that tool for the stroke. With **Click to switch**, click the button while the pen is above the screen to change to that tool, and click it again to go back.
-With **Quick wheel**, click the button while the pen is above the screen to open an arch above the pen tip. It holds undo and redo, the thickness presets, the pen, highlighter, eraser and lasso, and your colours. Tap an item to use it, and drag along the colours to see more. Click the button again, or move the pen away, to close it. It also closes after 4 seconds without use. Double-click the button to go straight back to the pen. A touch outside it closes it and draws with the tool you chose.
+With **Quick wheel**, click the button while the pen is above the screen to open an arch above the pen tip. It holds undo and redo, the thickness presets, the pen, highlighter, eraser and lasso, and your colors. Tap an item to use it, and drag along the colors to see more. Click the button again, or move the pen away, to close it. It also closes after 4 seconds without use. Double-click the button to go straight back to the pen. A touch outside it closes it and draws with the tool you chose.
 
 ## Live ink
 

@@ -16,13 +16,13 @@ Open the equation or figure library from the dock. Tap a tile, then tap a page. 
 
 Placed items stay editable text and lines. They are not pictures. If you cancel a placement, tap **Place** in the detail row to start again. To change size, rotation or line weight, lasso the placed item and use the selection toolbar.
 
-![The Equation database with the detail row for the selected equation at callout 1.](../help-img/library-place-detail.webp)
+![The Equations panel with the detail row for the selected equation at callout 1.](../help-img/library-place-detail.webp)
 
 ## Add your own
 
 The first tile in each category is the filled **Add** tile.
 
-![The Equation database with the Add equation tile at the top left of the grid.](../help-img/equation-library-add.webp)
+![The Equations panel with the Add equation tile at the top left of the grid.](../help-img/equation-library-add.webp)
 
 **Add equation** opens the equation dialog. **Add symbol** imports an SVG, PNG or JPEG. It then asks for a name and a category. Pick a category or make a new one.
 
@@ -48,7 +48,7 @@ An item holds up to 200 marks and 8 pictures. Each picture is at most 384 KB and
 
 ## Symbols
 
-To edit a symbol or use saved symbols, see [Edit and save symbols](../libraries/symbols.md).
+To edit a symbol or use saved symbols, see [Edit and save symbols](../libraries/symbols.md). Searching in Symbols also shows matching 3D models above the symbol results.
 
 ## Manage items
 

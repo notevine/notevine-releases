@@ -14,13 +14,19 @@ Notevine keeps your notebooks on this tablet and saves a portable copy of each o
 
 1. Notevine always keeps a private working copy of each notebook on the tablet, so writing is fast and works offline.
 2. The first time you open Home, you choose a folder. Notevine saves a .notevine copy of each notebook there after you edit it. These are ordinary files you can copy to a computer or a USB drive, and they stay if you uninstall the app.
-3. To change the folder, open Settings, Library and files, Notebook storage.
+3. To change the folder, tap the size at the top of the library, then tap Change. A notice shows in the library when copies cannot be saved.
 
 ## Storage use
 
-Tap the size at the top of the library to see how much space each folder and notebook uses. The popup lists the Bin and retained imports separately.
+Tap the size at the top of the library to see how much space each folder and notebook uses. The popup lists the Bin and original import files separately.
 
 ![The storage breakdown popup opened from the storage size chip in the library header.](../help-img/storage-breakdown.webp)
+
+## Original import files
+
+When everything in a file comes across, Notevine does not keep a second copy of it. When something is missing, the import result lists it and you choose **Keep original** or **Discard original**.
+
+To clear files that older imports kept, tap the storage size and then **Original import files**. Files that were fully imported can be removed together. The others show what you would lose. Your notebooks stay as they are, but a removed original can't be brought back.
 
 ## Offline by default
 

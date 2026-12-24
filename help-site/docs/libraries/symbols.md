@@ -26,7 +26,7 @@ Symbol categories reorder and hide the same way as equation categories. See [Equ
 
 ## Save symbols
 
-To save a drawing, lasso it and tap **Add to symbols**. Open **Saved** beside All, Recents and Favorites. Tap a symbol to place it.
+To save a drawing, lasso it, tap the three-dot button, then tap **Add to symbols**. Open **Saved** beside All, Recents and Favorites. Tap a symbol to place it.
 
 ![The selection toolbar under a lasso, with Add to symbols at callout 1.](../help-img/add-to-symbols-menu.webp)
 

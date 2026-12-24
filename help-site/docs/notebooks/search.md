@@ -24,7 +24,7 @@ Tap a result to jump to its highlighted location. In notebook search, use the ar
 
 ## Handwriting and scans
 
-Open Recognition, choose your language and download its model once. Recognition runs on your device. Scanned-text recognition currently supports Latin text.
+Tap Download when Search or a handwriting tool prompts you, or open Recognition to pick a language from the list. Recognition runs on your device. Scanned-text recognition currently supports Latin text.
 
 Recognition can make mistakes. Some imported handwriting and unreadable scans cannot be searched; check the indexing notes.
 

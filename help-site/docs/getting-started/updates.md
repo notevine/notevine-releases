@@ -23,6 +23,12 @@ Open Settings, then What's new. Every version is listed with what is new, improv
 
 If you installed Notevine from an app store, update it there instead.
 
+## Public beta versions
+
+Each public beta version is supported for six months. Settings, under Help and about, shows its last day. Notevine reminds you 30 days before.
+
+After that day, editing pauses if you can install a newer version. You can still open and export your notes. If there is no newer version, or you are offline, you can keep writing.
+
 ## Report a bug or send feedback
 
 In Settings, under Help and about, tap Report a bug or Send feedback. A short form opens on GitHub with your app version and tablet model filled in. Reports are public, so leave out anything private.

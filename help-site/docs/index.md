@@ -49,9 +49,9 @@ Choose a topic on the left, or search above. The same guide is in the app under 
 - [Select](editor/select/index.md)<br>Select handwriting and objects to move, resize, copy, style or export them.
 - [Shapes](editor/shapes.md)<br>Draw a line, shape or connector, then choose its type and style. Fill closed areas and measure your drawing.
 - [Sticker](editor/sticker.md)<br>Place an emoji sticker on the page.
-- [Sticky note](editor/sticky-note.md)<br>Place a colored sticky note on the page.
+- [Sticky note](editor/sticky-note.md)<br>Place a colored sticky note, write or type on it, and minimize it.
 - [Table](editor/table.md)<br>Add a table grid to a page.
-- [Tape](editor/tape.md)<br>Place a strip of tape over page content.
+- [Tape](editor/tape.md)<br>Place a strip of tape on a page. Solid tape hides what is under it until you tap it.
 - [Text](editor/text.md)<br>Add typed text to a page and format the text box or selected text.
 - [Zoom box](editor/zoom-box.md)<br>Make a magnified view of part of the page.
 - [Brush library](editor/brush-library.md)<br>Browse categorized brushes from the existing pen settings and keep your own presets.
@@ -63,6 +63,9 @@ Choose a topic on the left, or search above. The same guide is in the app under 
 - [Video](editor/video.md)<br>Add a video file or a web video link to a page and trim it. Tap a video to play it on the page, or open it full screen.
 - [Audio linked to notes](editor/audio-sync.md)<br>Record while you write, then replay the recording with your writing. Tap linked writing to hear what was said at that moment.
 - [Links](editor/links.md)<br>Link selected objects to a page, a section, another notebook, or a web address. Tap a linked object to follow the link.
+- [Websites on a page](editor/websites.md)<br>Put a live website on a notebook page, then crop it, scroll it and download files from it.
+- [Code blocks](editor/code.md)<br>Put colored, numbered code on a page. Type it, paste it or write it by hand.
+- [3D models](editor/models.md)<br>Put a 3D model on a page. Turn it, cut it open, take it apart, label it and quiz yourself.
 
 </div>
 
@@ -73,7 +76,7 @@ Choose a topic on the left, or search above. The same guide is in the app under 
 - [Pages or infinite canvas](editor/pages-vs-canvas.md)<br>A notebook can be read as separate pages or as one endless canvas. Both show the same content, so you can switch between them at any time.
 - [Sections and layers](editor/sections-layers.md)<br>Document layers group bookmarked pages. Ink layers hold your writing across the notebook. Use them to organize a busy page and hide what you do not need right now.
 - [Favorites and Home screen shortcuts](editor/page-favorites.md)<br>Mark the pages you use most, show only those, and open a page or notebook from your Home screen.
-- [Paper types](pages-canvas/paper-types.md)<br>New notebooks start with blank paper. Choose lined, grid, dots, isometric or music staff when you need a pattern.
+- [Paper types](pages-canvas/paper-types.md)<br>New notebooks start with blank paper. Choose a paper pattern, or a template such as Cornell notes or a weekly planner.
 
 </div>
 
@@ -110,7 +113,7 @@ Choose a topic on the left, or search above. The same guide is in the app under 
 - [Equation and figure libraries](libraries/equations-figures.md)<br>The equation and figure libraries hold math and diagrams you can place on a page. Save selected drawings as symbols and edit library items.
 - [Notebook sidebar](extensions/sidebar.md)<br>The notebook sidebar shows notebook information and the ChatGPT, Claude and Gemini tabs. You choose when a picture leaves the tablet.
 - [Edit and save symbols](libraries/symbols.md)<br>Edit a symbol's own lines. Save drawings as symbols and use the Saved list to place and manage them.
-- [Graphs and inserting results](calculator/graphs-and-insert.md)<br>The calculator can graph several functions and trace points on them. You choose what to add to your notebook, and closing the calculator adds nothing.
+- [Graphs and inserting results](calculator/graphs-and-insert.md)<br>Put 2D and 3D graphs on a page, then move, zoom and turn them in place. The calculator can also graph functions and add them to your notebook.
 - [Files panel](extensions/files.md)<br>Browse local folders and add supported files to a notebook from the Files panel.
 - [Show or hide extensions](extensions/show-hide.md)<br>Choose which extension buttons show on the toolbar.
 

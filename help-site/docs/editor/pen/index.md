@@ -20,7 +20,7 @@ Tap Pen in the toolbar. Then write on the page with a stylus or supported input.
 
 ![The Spectrum tab offers Hue, Saturation and Brightness controls, color formats and Done.](../../help-img/color-picker.webp)
 
-1. Tap the star to show your favorite brushes. Open Ink options to change line style in Simple layout.
+1. Tap the star to show your favorite brushes. Open **Ink options** beside it for the line style and pressure sensitivity.
 2. Set the width. Width changes with pressure. This setting is the nominal width.
 3. Pick a color. Tap the add-color button to open the color picker. It has Grid, Spectrum (with Hex, HSV and RGB) and Saved tabs. Tap **Done** to use the color. A tap outside the picker, or Back, restores the color you started with. To change a color, tap it while it is selected. To delete or move colors, hold any swatch. Tap a badge to delete a color, or drag a swatch to move it. Tap the check mark when you finish. When the row has more colors than fit, it scrolls.
 

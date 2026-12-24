@@ -16,7 +16,7 @@ Turn on **Link to notes** in the audio bar or in Audio options. It is on by defa
 
 Notevine also remembers where you looked, so a page change or a pan replays too.
 
-When you stop, tap **Insert**. The recording card goes where you last wrote, or in the middle of the view. A recording that you only save to the library has no links.
+When you stop, tap **Insert**. The recording card goes where you last wrote, or in the middle of the view. A recording that you only save to the library has no links, but it keeps any chapters you marked.
 
 ## Replay
 
@@ -25,7 +25,8 @@ Play the recording card. As it plays, the items written at that moment show in b
 ![Week 3 lecture playing with Recall, with part of the line Light splits water highlighted in blue.](../help-img/audio-recall.webp)
 
 - The view pans, zooms, turns and changes page as it did while you recorded. A pan or zoom of your own pauses this until you press play again.
-- While the recording is loaded with Replay writing on, tap linked writing with a finger to jump to that moment. With the pen, use the Select or Video tool.
+- While the recording is loaded with Replay writing on, tap linked writing with a finger to jump to that moment. With the pen, use the Select or Widgets tool.
+- Graphs, websites and 3D models are linked too, and each line of a code block has its own time. Tap one to hear its moment. Tap it again within three seconds to open it. With the Select tool, the second pen tap selects it.
 - In the audio library, turn off **Replay writing** to hear the recording only. The library remembers this setting.
 - Play a library recording to replay its writing. If the writing is in another note, Notevine opens that note. Tap **Back** to return.
 - To play a recording without its writing, tap **Play without recall**. The card menu has the same command.

@@ -12,7 +12,7 @@ Folders group your notebooks, and you can move, rename or recolor them. Use them
 
 ## Make a folder
 
-1. In the library, tap the new button and choose New folder.
+1. In the library, tap New, then Folder.
 2. Type a name and confirm.
 
 ## Move a notebook
@@ -24,6 +24,11 @@ Folders group your notebooks, and you can move, rename or recolor them. Use them
 
 1. Open the notebook's menu.
 2. Choose Rename, type the new name and confirm.
+
+## Duplicate a notebook
+
+1. Open the notebook's menu.
+2. Choose Duplicate. The copy appears in the same folder, with its own pages, pictures and recordings.
 
 ## Folder looks
 

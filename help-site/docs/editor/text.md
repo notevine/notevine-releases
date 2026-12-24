@@ -18,7 +18,7 @@ Choose Text and tap or drag on the page to make a text box. Tap existing text to
 
 ## Options
 
-Set font, size, bold, italic, underline, color, alignment and box width in the options row. Select text to format a range.
+Set font, size, bold, italic, underline, color and alignment in the options row. Before you type, they set how the next text looks. While you type, they format the text, or only the range you select. You can also set the box width then.
 
 ## Limits
 

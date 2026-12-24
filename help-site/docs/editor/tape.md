@@ -1,13 +1,13 @@
 ---
 title: "Tape"
-description: "Place a strip of tape over page content."
+description: "Place a strip of tape on a page. Solid tape hides what is under it until you tap it."
 ---
 [Help](../index.md) &gt; Writing & Editing &gt; [The toolbar](../editor/toolbar/index.md)
 { .nv-crumbs }
 
 # Tape
 
-Place a strip of tape over page content.
+Place a strip of tape on a page. Solid tape hides what is under it until you tap it.
 { .nv-summary }
 
 ![Tape tool selected with its style controls visible.](../help-img/tool-tape.webp)
@@ -20,9 +20,15 @@ Choose Tape, then drag on the page to place a strip.
 
 Choose its width, color and opacity in the options row.
 
-## Limits
+## Study with tape
 
-Tape uses the listed widths, colors and opacity levels.
+1. Choose Tape, then tap the solid circle in the options row.
+2. Drag over the words you want to learn. The tape hides them.
+3. Tap a strip with a finger to look under it. Tap it again to cover the words.
+
+When more than one strip is open, tap Cover all in the message. The last button in the options row covers or opens every strip in the notebook.
+
+To move or delete a strip, select it with the lasso. Looking under tape does not fill the undo history.
 
 ## Related topics
 
