@@ -19,6 +19,7 @@ jobs:
         run: |
           import json
           import os
+          import re
           from urllib.error import HTTPError, URLError
           from urllib.request import Request, urlopen
 
@@ -35,16 +36,53 @@ jobs:
 
           version = release["tag_name"][:128]
           title = ("Notevine beta " if release["prerelease"] else "Notevine ") + version
-          notes = (release.get("body") or "").strip() or "Release notes are available on GitHub."
-          suffix = "\n\n[Full changelog](" + release_url + ")"
-          if len(notes) + len(suffix) > 4096:
-              notes = notes[:4096 - len(suffix) - 1].rstrip() + "…"
+          notes = (release.get("body") or "").strip()
+          sections = {}
+          section = None
+          for line in notes.splitlines():
+              heading = re.match(r"^#{1,6}\s+(.+?)\s*#*\s*$", line)
+              if heading:
+                  name = heading.group(1).strip().strip("*_").lower()
+                  section = name if name in ("new", "improved", "fixed") else None
+                  if section:
+                      sections.setdefault(section, [])
+              elif section and re.match(r"^\s*[-*+]\s+", line):
+                  sections[section].append(line.strip())
+              elif section and line.startswith("  ") and sections[section]:
+                  sections[section][-1] += " " + line.strip()
+
+          highlights = []
+          shown = 0
+          total = sum(len(items) for items in sections.values())
+          for name in ("new", "improved", "fixed"):
+              items = sections.get(name, [])
+              if not items:
+                  continue
+              selected = []
+              for item in items:
+                  if len(selected) == 4:
+                      break
+                  if len("\n".join(selected + [item])) > 1000:
+                      continue
+                  selected.append(item)
+              if selected:
+                  shown += len(selected)
+                  highlights.append("**" + name.title() + "**\n" + "\n".join(selected))
+              else:
+                  highlights.append("**" + name.title() + "**\nSee the full changelog.")
+          omitted = total - shown
+          if omitted:
+              highlights.append(f"Plus {omitted} more {'change' if omitted == 1 else 'changes'}.")
+          if not highlights:
+              highlights.append("Release notes are available on GitHub.")
+          highlights.append("[Full changelog](" + release_url + ")")
+          description = "\n\n".join(highlights)
 
           payload = {
               "embeds": [{
                   "title": title,
                   "url": release_url,
-                  "description": notes + suffix,
+                  "description": description,
                   "color": 0x0166FE,
               }],
               "allowed_mentions": {"parse": []},
