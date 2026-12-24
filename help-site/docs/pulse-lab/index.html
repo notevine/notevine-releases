@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pulse after exercise</title>
+<meta name="description" content="A ten-minute lab: measure how fast your heart settles after two minutes of running on the spot.">
+<style>
+@font-face{font-family:Bricolage;src:url(bricolage.woff2) format("woff2");font-weight:200 800;font-display:block}
+:root{--ink:#17302c;--soft:#52665f;--trace:#cf2f2a;--paper:#fdeeea;--grid:#f3c9c1;--rest:#157a6e}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:400 19px/1.55 Bricolage,sans-serif}
+main,header{max-width:760px;margin:0 auto;padding:0 40px}
+header{padding-top:36px}
+h1{font-size:clamp(38px,8vw,60px);line-height:1.02;letter-spacing:-.025em;font-weight:700;margin:0 0 14px}
+h2{font-size:29px;line-height:1.2;letter-spacing:-.01em;font-weight:650;margin:52px 0 10px}
+p{margin:0 0 14px;max-width:36em}
+.strip{background:var(--paper);margin:26px 0 10px}
+.strip svg,.chart svg{display:block;width:100%;height:auto}
+.strip svg{max-width:1100px;margin:0 auto}
+.note{color:var(--soft);font-size:17px}
+text{font-family:Bricolage,sans-serif;fill:var(--soft);font-size:17px}
+ol{padding-left:1.3em;margin:0}li{padding-left:.35em;margin-bottom:9px}li::marker{font-weight:700;color:var(--trace)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:9px 0;border-bottom:1.5px solid #dbe4e1;font-weight:400}
+thead th{font-weight:650;border-color:var(--ink)}
+.end{padding-bottom:64px}
+@media(max-width:520px){main,header{padding-left:22px;padding-right:22px}body{font-size:17px}text{font-size:24px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Pulse after exercise</h1>
+  <p>Run on the spot for two minutes, then stop. Your heart slows quickly at first, then more and more gently.</p>
+</header>
+<div class="strip"><svg id="strip" viewBox="0 0 760 190" role="img" aria-label="Heartbeats over eight minutes. The spikes start close together and spread apart as the pulse settles."></svg></div>
+<main>
+  <p class="note">Eight minutes of recovery. Each spike stands for 30 heartbeats.</p>
+  <h2>Eight minutes back to normal</h2>
+  <div class="chart"><svg id="chart" viewBox="0 0 690 380" role="img" aria-label="Pulse falls from 120 to about 70 beats per minute in eight minutes."></svg></div>
+  <h2>Try it</h2>
+  <ol>
+    <li>Sit still for five minutes and count your resting pulse.</li>
+    <li>Run on the spot for two minutes.</li>
+    <li>Stop. Count your pulse for 15 seconds and multiply by four.</li>
+    <li>Count again every minute until you reach your resting pulse.</li>
+  </ol>
+  <h2>Example readings</h2>
+  <table><thead><tr><th scope="col">Minutes after stopping</th><th scope="col">Beats per minute</th></tr></thead><tbody id="rows"></tbody></table>
+  <h2>What to look for</h2>
+  <p>The gap to your resting pulse shrinks by the same fraction each minute, so the curve is steep at the start and flat at the end. A fitter heart usually has a steeper curve.</p>
+  <p class="note end">The readings are made up for this lesson. Stop if you feel dizzy or unwell.</p>
+</main>
+<script>
+const k=.5, pulse=t=>70+50*Math.exp(-k*t)
+const el=(p,n,a,s)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',n);for(const i in a)e.setAttribute(i,a[i]);if(s!=null)e.textContent=s;p.append(e);return e}
+// ECG paper, and one spike each time the beats counted from the same formula pass another 30
+const s=document.getElementById('strip')
+let g='';for(let x=0;x<=760;x+=19)g+=`M${x} 0V190`;for(let y=0;y<=190;y+=19)g+=`M0 ${y}H760`
+el(s,'path',{d:g,stroke:'var(--grid)','stroke-width':1})
+const beats=t=>70*t+50/k*(1-Math.exp(-k*t)), Y=112
+let d=`M0 ${Y}`,next=12
+for(let t=0;t<8;t+=.002)if(beats(t)>=next){next+=30;const x=t/8*760;if(x>742)break
+ d+=`H${x-7}q2 -10 4 0h1.5l1.8 8 3.2 -80 3.4 94 2.4 -22h1.2q2.8 -15 5.6 0`}
+el(s,'path',{d:d+'H760',fill:'none',stroke:'var(--trace)','stroke-width':2.4,'stroke-linejoin':'round'})
+const c=document.getElementById('chart'),X=t=>52+t*76,V=v=>330-(v-60)*4.7
+for(const v of [60,80,100,120]){el(c,'line',{x1:52,x2:668,y1:V(v),y2:V(v),stroke:'#dbe4e1','stroke-width':1.5});el(c,'text',{x:40,y:V(v)+6,'text-anchor':'end'},v)}
+for(let t=0;t<=8;t+=2)el(c,'text',{x:X(t),y:358,'text-anchor':'middle'},t?t+' min':'stop')
+el(c,'line',{x1:52,x2:668,y1:V(70),y2:V(70),stroke:'var(--rest)','stroke-width':2.5,'stroke-dasharray':'7 7'})
+el(c,'text',{x:58,y:V(70)-10,style:'fill:var(--rest);font-weight:650'},'Resting pulse, 70')
+let q='';for(let t=0;t<=8.01;t+=.1)q+=(q?'L':'M')+X(t).toFixed(1)+' '+V(pulse(t)).toFixed(1)
+el(c,'path',{d:q,fill:'none',stroke:'var(--trace)','stroke-width':4,'stroke-linecap':'round'})
+const off=[0,1,-1,1,0,-1,1,0,0],rows=document.getElementById('rows')
+for(let t=0;t<=8;t++){const v=Math.round(pulse(t))+off[t];el(c,'circle',{cx:X(t),cy:V(v),r:6.5,fill:'#fff',stroke:'var(--trace)','stroke-width':3.5});if(t%2==0)rows.insertAdjacentHTML('beforeend',`<tr><td>${t}</td><td>${v}</td></tr>`)}
+</script>
+</body>
+</html>
