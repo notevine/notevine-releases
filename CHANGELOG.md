@@ -1,5 +1,66 @@
 # Changelog
 
+## Beta 0.3.0
+
+_Widgets, study tape and page colors for imports, 2026-12-23_
+
+### New
+- The Widgets tool: Tap Widgets in the toolbar. A second row opens with websites, graphs, 3D models and code. Video files and video links are there now too.
+- Graph widget: Plot up to six formulas in 2D or 3D. Put a letter in a formula and drag its slider to see the curve change.
+- 3D model widget: Turn a molecule, a cell or a heart, cut it open, and hide its labels to quiz yourself. You can import your own model too.
+- Website widget: Put a web page in your notes. Scroll it, crop it and download files from it.
+- Code widget: Type or write code by hand, and the block colors it by language. Open a code file, or share the block as one. The block shows code and does not run it.
+- Turn handwriting into a widget: Circle a formula with the lasso and tap Turn into graph. Fractions, powers and roots work. The name of a molecule finds its 3D model, and written code becomes a code block.
+- Page colors for imports: Tap the three dots at the top of a notebook, then pick a paper color for imported PDF, Word and PowerPoint pages, or your own. On dark paper the text turns light. Exports keep the original.
+- Study tape covers an answer. Tap the tape to look, and tap again to cover it.
+- Tap the minus on a widget or a video to make it a small card. Tap the card to open it again.
+- Give a widget a color with the lasso. The card takes a tint and its text stays easy to read. Black removes it.
+- Written code and equations take the place of your handwriting. Tap Keep handwriting to have both.
+- Paste a link or code, and add it as a video, a website or a code block.
+- Study page makes a page with a labeled 3D model and room for notes. Draw on this view puts a picture of the model beside it, to write on.
+- Add chapter marks to recordings and videos. Recordings also replay with graphs, websites, models and code.
+- Add a link to handwriting, shapes or text from the lasso toolbar. It can open a page, a notebook or a website.
+- Tap a printed checkbox on to-do, meeting and planner paper to tick it.
+- Pictures in imports keep their colors on dark paper. To match them to the paper, turn on Invert images in the notebook menu.
+- When an import leaves something out, you choose to keep the original file or discard it.
+- Duplicate a notebook from its menu in the library.
+- Duplicate a layer, or merge it with the one before it.
+- A color taken with the eyedropper stays beside your colors for 30 seconds.
+- A Widgets tour in Help, and a highlights tour that starts with writing and adding a widget.
+- Each beta version now shows its last supported day in Settings, under Help and about. After it, you can still open and export your notes.
+
+### Improved
+- Hold a line to straighten it sooner. It snaps level and upright, and follows the pen until you lift it.
+- Turn hold to straighten off for a brush once, and it stays off in every notebook.
+- When pages scroll side to side, the scroll bar is at the bottom and stays clear of the toolbars.
+- Scroll with a mouse or touchpad. Hold Ctrl to zoom. Page Up, Page Down, Home and End work too.
+- Export starts with every page selected. In a notebook with bookmarks, This section selects only the section you are in.
+- Search finds more of your handwriting, and shows the notebooks you edited last first.
+- Thin lines and small text on colored pages stay clear when you zoom out.
+- Links in imported PDF, Word and PowerPoint pages open with a tap, and links stay tappable in PDF exports.
+- Videos moved to the Widgets tool, and they stay on their card while you move the page.
+- Widgets is on the Simple toolbar. To move it back to Insert, unpin it there.
+- Delete an open widget or video from its More menu, without the lasso.
+- Hold a button in a widget to see its name, or turn on Show tool names to see it on hover.
+- Audio cards have a new look, with skip buttons beside play.
+- Saved views have their own row in the canvas settings in Infinite.
+- Popups, menus, imports and the library have simpler layouts on every screen size.
+- The library shows storage only when it needs you.
+
+### Fixed
+- Guides, brush options and other tool settings no longer reset when you close or update the app.
+- The app no longer closes when you tap the page number or a page's menu.
+- Finger strokes no longer glitch on some phones.
+- Pages with a paper color no longer flash when you draw, undo, move or zoom.
+- Moving, deleting and zooming sections no longer flashes or shows old copies.
+- A tap outside the equation editor no longer loses what you typed.
+- Editing an equation no longer removes other items grouped with it.
+- Equations made from the calculator keep their minus signs.
+- Exports and restores work when storage is almost full.
+- Exported and duplicated notebooks no longer include pictures you deleted.
+- Reset in Customize toolbar brings back every button that Simple starts with.
+- Search no longer says nothing was found while it is still reading a notebook.
+
 ## Beta 0.2.3
 
 _A new page setup, planners and Cornell notes, and chemistry figures, 2026-12-14_
