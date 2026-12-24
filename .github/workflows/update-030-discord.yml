@@ -92,7 +92,29 @@ jobs:
               if not highlights:
                   highlights.append("Release notes are available on GitHub.")
               highlights.append("[Full changelog](" + release_url + ")")
-              description = "\n\n".join(highlights)
+              if total != 51:
+                  raise SystemExit("The release notes changed; review the highlights before editing.")
+              description = (
+                  "**New**\n"
+                  "- Add websites, graphs, 3D models, code and videos with the new Widgets tool.\n"
+                  "- Plot up to six formulas in 2D or 3D with the graph widget.\n"
+                  "- Explore 3D models, hide their labels or import your own.\n"
+                  "- Turn handwritten formulas, molecule names and code into widgets.\n"
+                  "- Change the page color of imported PDF, Word and PowerPoint files.\n"
+                  "- Use study tape to cover and reveal answers.\n\n"
+                  "**Improved**\n"
+                  "- Straighten lines sooner and adjust them until you lift the pen.\n"
+                  "- Keep the hold-to-straighten setting for each brush across notebooks.\n"
+                  "- Use mouse and touchpad scrolling, keyboard navigation and Ctrl to zoom.\n"
+                  "- Find more handwriting in search, with recently edited notebooks first.\n\n"
+                  "**Fixed**\n"
+                  "- Tool settings no longer reset when you close or update the app.\n"
+                  "- Tapping a page number or page menu no longer closes the app.\n"
+                  "- Finger strokes no longer glitch on some phones.\n"
+                  "- Colored pages no longer flash during drawing, undo, movement or zoom.\n\n"
+                  "Plus 37 more changes.\n\n"
+                  "[Full changelog](" + release_url + ")"
+              )
               payload = {"embeds": [{
                   "title": ("Notevine beta " if release["prerelease"] else "Notevine ") + tag,
                   "url": release_url,
