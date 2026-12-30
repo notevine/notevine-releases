@@ -1,5 +1,50 @@
 # Changelog
 
+## Beta 0.3.1
+
+_Search that works, simpler text boxes and an outline, 2026-12-30_
+
+### New
+- Search, rebuilt: Matches show up while your notes are still being read, and search repairs itself when its index can't be opened. The panel no longer covers the page you jump to.
+- Text boxes that fit: Tap and type. The box fits its text, and a handle on each side sets where the lines wrap. Notes with a color have a handle on all four sides.
+- An outline of your notebook: Open the Pages panel and tap Outline to see your layers, chapters and sections. A tap takes you there. PDFs you import bring their own chapters. To name a page, tap the number above it, then Rename.
+- Better handwriting to code and graphs: More signs, powers and fractions are read. If your writing could mean two formulas, a message shows what was read, with one tap to correct it.
+- Go round anything with the lasso and tap Cover with tape. The tape takes the shape you drew.
+- The Shapes tool has its own row of colors. All shapes opens the rest of the shapes.
+- Toolbar icons are bolder and easier to tell apart, and every lasso mode has its own button.
+- The eraser follows the pen's pressure: press harder and it grows. The circle shows its size.
+- Turn on Keep lasso on in Settings, Pen and touch, to draw one lasso after another.
+- Set the range and the step of a graph slider. Drag the small numbers, or tap one to type.
+- An Audio tour in Help. Record while you write, then tap a word to hear that moment.
+- A new example notebook, Biology 101, with a 3D heart, live graphs and a lab PDF. New libraries start with it and a short tour.
+
+### Improved
+- A graph, a model or code goes back to being a picture when you zoom out too far to use it.
+- After a lasso you go back to the tool you used before, not always the pen.
+- The frame around lassoed text sits close to the words.
+- Font size, Line style, Arrange and Audio options show every choice at once in a smaller menu.
+- Start a layer from the corner of any page in the Pages panel. The button shows the layer's color.
+- Tours are shorter, and their card sits next to the button it explains. They show Focus mode too.
+- Setup ends sooner. Choose your folder and start.
+- Pick a page in the Pages panel while you are zoomed out, and it opens close enough to read.
+- The app rests while you read, and works less while you write, record or play audio, to save battery.
+- Keep screen awake lets the screen turn off after 20 minutes without a touch.
+
+### Fixed
+- Thick strokes no longer flash as you zoom in a notebook you just opened.
+- Search shows a notebook once, not twice.
+- Imported PDFs keep notes, stamps and handwriting that other apps saved as annotations. Import the file again to see them.
+- With the text tool, dragging a finger scrolls the page and no longer adds text boxes.
+- A notebook with changes that can't be saved stays open when you open another one.
+- Split screen buttons keep working when a notebook can't be closed.
+- Text that grows past the end of the last page stays on that page.
+- The empty strip at the bottom goes away when you hide the taskbar.
+- A recording you insert no longer covers the words you just wrote.
+- Notebooks with very long names can be exported.
+- An import tells you when notes saved in a PDF could not be copied.
+- Deleting a notebook forever also deletes its cover and page pictures.
+- Setup and Settings fill the whole screen.
+
 ## Beta 0.3.0
 
 _Widgets, study tape and page colors for imports, 2026-12-23_
