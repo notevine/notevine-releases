@@ -18,7 +18,7 @@ Choose Shapes, select a shape from the options row, then drag on the page to dra
 
 ## Options
 
-The shape picker offers the available shape types. Use line style and ink settings in the options row.
+The row has a line, an arrow, a rectangle, an ellipse and the last other shape you used. Tap All shapes, the three small shapes, for every shape and the measurement settings. The colors set the color of new shapes. Until you pick one, shapes use the pen's color. The line width and line style are always the pen's.
 
 ## Straighten a stroke
 

@@ -62,7 +62,7 @@ Choose a topic on the left, or search above. The same guide is in the app under 
 - [Audio](editor/audio/index.md)<br>Record audio, then insert it into the note or save it to a folder in the audio library. Tap audio to play or pause it.
 - [Video](editor/video.md)<br>Add a video file or a web video link to a page and trim it. Tap a video to play it on the page, or open it full screen.
 - [Audio linked to notes](editor/audio-sync.md)<br>Record while you write, then replay the recording with your writing. Tap linked writing to hear what was said at that moment.
-- [Links](editor/links.md)<br>Link selected objects to a page, a section, another notebook, or a web address. Tap a linked object to follow the link.
+- [Links](editor/links.md)<br>Link selected objects to a page, a layer, another notebook, or a web address. Tap a linked object to follow the link.
 - [Websites on a page](editor/websites.md)<br>Put a live website on a notebook page, then crop it, scroll it and download files from it.
 - [Code blocks](editor/code.md)<br>Put colored, numbered code on a page. Type it, paste it or write it by hand.
 - [3D models](editor/models.md)<br>Put a 3D model on a page. Turn it, cut it open, take it apart, label it and quiz yourself.
@@ -74,7 +74,7 @@ Choose a topic on the left, or search above. The same guide is in the app under 
 <div class="nv-topics" markdown>
 
 - [Pages or infinite canvas](editor/pages-vs-canvas.md)<br>A notebook can be read as separate pages or as one endless canvas. Both show the same content, so you can switch between them at any time.
-- [Sections and layers](editor/sections-layers.md)<br>Document layers group bookmarked pages. Ink layers hold your writing across the notebook. Use them to organize a busy page and hide what you do not need right now.
+- [Sections and layers](editor/sections-layers.md)<br>Document layers group pages that follow each other. Ink layers hold your writing across the notebook. Use them to organize a busy page and hide what you do not need right now.
 - [Favorites and Home screen shortcuts](editor/page-favorites.md)<br>Mark the pages you use most, show only those, and open a page or notebook from your Home screen.
 - [Paper types](pages-canvas/paper-types.md)<br>New notebooks start with blank paper. Choose a paper pattern, or a template such as Cornell notes or a weekly planner.
 

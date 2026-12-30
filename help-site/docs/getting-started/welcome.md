@@ -26,7 +26,7 @@ Notevine is a handwriting notebook. You write with a stylus or your finger. You 
 1. Read [Where your notes are stored](../getting-started/storage.md) to learn where your files go.
 2. Follow [Make your first notebook](../getting-started/first-notebook.md).
 3. Learn the [toolbar](../editor/toolbar/index.md) to find the pen, eraser and other tools.
-4. To see a finished notebook first, tap **Open an example notebook** in an empty library. It adds a copy you can change or delete.
+4. To see a finished notebook first, open **Biology 101** in your library. It is an example you can change or delete. If it is not there, an empty library has **Open an example notebook**.
 
 ## Related topics
 

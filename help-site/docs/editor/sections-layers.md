@@ -1,26 +1,26 @@
 ---
 title: "Sections and layers"
-description: "Document layers group bookmarked pages. Ink layers hold your writing across the notebook. Use them to organize a busy page and hide what you do not need right now."
+description: "Document layers group pages that follow each other. Ink layers hold your writing across the notebook. Use them to organize a busy page and hide what you do not need right now."
 ---
 [Help](../index.md) &gt; Pages & Infinite Canvas
 { .nv-crumbs }
 
 # Sections and layers
 
-Document layers group bookmarked pages. Ink layers hold your writing across the notebook. Use them to organize a busy page and hide what you do not need right now.
+Document layers group pages that follow each other. Ink layers hold your writing across the notebook. Use them to organize a busy page and hide what you do not need right now.
 { .nv-summary }
 
 ## Document layers
 
-A document layer groups bookmarked pages. In infinite canvas view, it moves with its pages, and hiding it excludes it from infinite canvas exports.
+A document layer starts at a page you choose and holds the pages after it, up to the next layer. In infinite canvas view, it moves with its pages, and hiding it excludes it from infinite canvas exports.
 
-A new notebook has an outlined All pages group and one base ink layer. On the Document layers tab, tap the plus to open the Pages panel and bookmark a page to start a layer.
+A new notebook has an outlined All pages group and one base ink layer. In the Pages panel, tap the layer button in the corner of a page to start a layer there. Tap it again to join the pages to the layer before. A page menu has the same action under More.
 
 ![The layers rail beside The Cell document layer. The marked tabs switch between document and ink layers.](../help-img/document-layer-and-toolbar.webp)
 
 ## Ink layers
 
-Ink layers hold writing across the notebook, with higher layers covering lower ones.
+Higher ink layers cover lower ones.
 
 1. Tap a layer to write on it, or tap it again to return to the base ink layer.
 2. Press and hold an ink layer for its settings, or drag it to reorder.
@@ -32,15 +32,15 @@ To move writing to its own layer, select it with the lasso, open More, and tap N
 
 In infinite canvas view, each page and layer has a grabber handle at its edge.
 
-1. Tap a page's grabber to open its menu (with Recent copies, Copy link and Add to Home screen under More).
-2. Tap a layer's grabber for its actions. Tap More for others.
+1. Tap a page's grabber to open its menu. Copy link and Add to Home screen are under More.
+2. Tap a layer's grabber for its actions.
 3. Press a grabber and drag to move its page or layer.
 
 ![Page 1 menu with Hide from canvas at callout 1. The menu also shows Lock position, Duplicate, Copy, Paste after, Page setup and More.](../help-img/page-grabber-menu.webp)
 
 ![The Cell layer menu with Fit layer at callout 1, Arrange pages at 2, Export layer at 3 and More at 4.](../help-img/layer-grabber-menu.webp)
 
-Hide from canvas removes a page or layer from the canvas and its exports.
+Hide from canvas also hides it from canvas exports.
 
 ## Layer color
 
@@ -54,11 +54,16 @@ Tap a layer's grabber, then tap Color at the bottom of its menu to show the swat
 
 ![The color picker for a layer, with the color field at callout 1, the hex field at 2 and Done at 3.](../help-img/layer-color-picker.webp)
 
-## Open the Pages panel
+## Name pages and use the outline
 
-On the Document layers tab, tap the plus.
+Open the Pages panel from the toolbar.
 
-![The Pages on canvas panel with page thumbnails and add controls.](../help-img/pages-panel.webp)
+- To name a page, tap its number pill in Infinite view, or open its menu in the Pages panel, then tap Rename. The name shows in both.
+- Tap **Outline** for a list of layers and named pages. Tap one to go there, or hold it to rename it. The arrow folds it.
+- When you name a page, choose **Section** to put it under the chapter before it.
+- Imported PDFs bring their chapters.
+
+![The Pages panel on Outline, with the layers and their named pages.](../help-img/pages-panel.webp)
 
 ## Duplicate and merge layers
 
@@ -73,7 +78,7 @@ Press and hold a layer in the toolbar for these actions.
 
 ![Biology 101 zoomed out on the infinite canvas, with pages arranged in seven named clusters.](../help-img/canvas-cluster-layout.webp)
 
-In infinite canvas view, Notevine asks once per notebook whether to arrange document layers as clusters. You can also open Arrange from the notebook menu.
+Notevine asks once per notebook whether to arrange document layers as clusters. You can also open Arrange from the notebook menu.
 
 ## Hidden layers
 

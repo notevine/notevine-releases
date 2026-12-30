@@ -14,7 +14,7 @@ Settings holds the choices for the whole app, such as theme, toolbar, stylus, ca
 
 Settings has these groups:
 
-- General: theme, keep screen awake and tap vibration.
+- General: theme, keep screen awake and tap vibration. An open notebook keeps the screen on until 20 minutes without a touch.
 - Editor and toolbar: layout (Simple or Advanced), writing hand, layers rail side, toolbar and menu size, main toolbar position, show tool names, and toolbar buttons. See [The toolbar](../editor/toolbar/index.md).
 - Pen and touch: finger drawing, pressure sensitivity, strict palm rejection, shape straightening, undo and redo gestures, scribble erasing, the pen button, the pen hover circle and alignment guides. Advanced holds live ink and prediction. See [Stylus and touch gestures](../customization/stylus-and-gestures.md).
 - Library and files: weekly tasks on Home, starter pages for imports, and screenshots.

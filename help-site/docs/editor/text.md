@@ -14,7 +14,14 @@ Add typed text to a page and format the text box or selected text.
 
 ## Use it
 
-Choose Text and tap or drag on the page to make a text box. Tap existing text to edit it.
+Choose Text and tap the page to type there. Tap existing text to edit it. Tap beside the text when you are done. Dragging a finger scrolls the page, as with any other tool.
+
+## Change the size
+
+The box fits its text and grows as you type.
+
+- Drag the handle on its left or right side to set where the lines wrap. The text keeps its size.
+- Select the text with the lasso and drag a corner to make the text larger or smaller.
 
 ## Options
 

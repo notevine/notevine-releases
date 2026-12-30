@@ -15,9 +15,9 @@ Short tours that show a tool and then ask you to try it in your own notebook. Ea
 1. Open Help. The Guided tours cards are at the top of the Help home.
 2. Tap a tour. It starts in the open notebook, or in the next notebook you open.
 
-![The Notevine highlights card with its progress steps, a prompt to open Widgets, and a Skip button.](../help-img/tour-step.webp)
+![A tour card beside the Pages and Infinite switch, with its progress steps, what to do, and a Skip button.](../help-img/tour-step.webp)
 
-3. You can also start Editor basics from Settings, under Help and about.
+3. You can also start Editor basics from Settings, under Help and about. In a new library, tap the Biology 101 example to look around. To repeat that tour, open its ⋮ menu and choose **Take the tour**.
 
 ## How a tour works
 
@@ -27,14 +27,13 @@ Short tours that show a tool and then ask you to try it in your own notebook. Ea
 
 ## The tours
 
-- **Notevine highlights:** write, add a widget, switch between Pages and Infinite views, and try Focus. The introduction offers this tour.
-- **Editor basics:** writing, undo and redo, pen colors, selecting and the two views.
-- **Pages and Infinite:** the pages panel, adding pages and finding your way on the canvas.
+- **Editor basics:** writing, undo and redo, pen colors and selecting.
+- **Pages, Infinite and Focus:** the pages panel, adding pages, finding your way on the canvas, and hiding the sidebars.
 - **Tools:** highlighter, eraser, shapes and text.
+- **Audio:** recording while you write, then tapping a word to hear that moment.
 - **Widgets:** adding a graph, code, 3D model, website or video, using it on the page and making it small.
 - **Extensions:** the calculator, Canvas, Files with drag and drop, and the equation and symbol libraries.
 - **Layers:** how to make ink layers and document layers, and their settings.
-- **Audio and video:** recording with your notes, and videos on the page.
 
 ## Related topics
 

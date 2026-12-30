@@ -12,7 +12,7 @@ Mark the pages you use most, show only those, and open a page or notebook from y
 
 ## Favorite pages
 
-Open a page's menu and choose Add to favorites. A favorite page shows a star in the Pages panel. Tap the star at the top of the panel to show only favorites.
+Open a page's menu and choose Add to favorites. A favorite page shows a star in the Pages panel. Tap **Favorites** at the top of the panel to show only those pages.
 
 Favorite pages from all notebooks also appear in the Favorites tab on the library home screen. Tap a card there to open that notebook at that page.
 

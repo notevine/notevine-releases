@@ -1,13 +1,13 @@
 ---
 title: "Links"
-description: "Link selected objects to a page, a section, another notebook, or a web address. Tap a linked object to follow the link."
+description: "Link selected objects to a page, a layer, another notebook, or a web address. Tap a linked object to follow the link."
 ---
 [Help](../index.md) &gt; Writing & Editing &gt; [The toolbar](../editor/toolbar/index.md) &gt; [Select](../editor/select/index.md)
 { .nv-crumbs }
 
 # Links
 
-Link selected objects to a page, a section, another notebook, or a web address. Tap a linked object to follow the link.
+Link selected objects to a page, a layer, another notebook, or a web address. Tap a linked object to follow the link.
 { .nv-summary }
 
 ## Make a link
@@ -20,7 +20,7 @@ Link selected objects to a page, a section, another notebook, or a web address. 
 
 Choose one of these destinations:
 
-- A page or a section of this notebook: tap this notebook, then tap the page or the section. A section link opens the section's first page.
+- A page or a layer of this notebook: tap this notebook, then tap the page or the layer. A layer link opens the first page of the layer.
 - Another notebook. Tap the notebook, then tap one of its pages, or Open notebook.
 - A web address. Type or paste it, then tap Link.
 - A link you copied. Choose Paste copied link.

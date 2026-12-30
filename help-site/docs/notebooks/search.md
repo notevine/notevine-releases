@@ -18,13 +18,13 @@ Find notes and jump to a matching page or canvas region.
 
 ## Find a match
 
-Type a word, a word's beginning, or a phrase in double quotes. Use Filters to narrow the results.
+Type a word, a word's beginning, or a phrase in double quotes. Tap a kind, such as Handwriting or Documents, to narrow the results.
 
 Tap a result to jump to its highlighted location. In notebook search, use the arrows for previous and next matches. With a keyboard, use Up/Down, Enter to open, and Escape to close.
 
 ## Handwriting and scans
 
-Tap Download when Search or a handwriting tool prompts you, or open Recognition to pick a language from the list. Recognition runs on your device. Scanned-text recognition currently supports Latin text.
+Tap Download when Search or a handwriting tool prompts you. To pick another language, tap the options button in Search, then Handwriting language. Recognition runs on your device. Scanned-text recognition currently supports Latin text.
 
 Recognition can make mistakes. Some imported handwriting and unreadable scans cannot be searched; check the indexing notes.
 
@@ -32,7 +32,7 @@ Recognition can make mistakes. Some imported handwriting and unreadable scans ca
 
 Existing notes become searchable in the background. Large libraries may take time. Edits update after a short pause.
 
-Search options lets you clear history or rebuild the index without changing your notes. With Cloud sync, cloud-only notes show title matches until you download their content.
+The options button also lets you clear history or rebuild the index without changing your notes. With Cloud sync, cloud-only notes show title matches until you download their content.
 
 ## Related topics
 

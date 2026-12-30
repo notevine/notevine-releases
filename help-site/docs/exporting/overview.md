@@ -32,7 +32,7 @@ Picture PDF for large canvases is off by default. It sits under More options whe
 
 - Entire notebook exports every page.
 - A page range such as 2-5, 8 exports only those pages.
-- On the Infinite tab, choose Entire canvas, Viewport, Section, Selected objects, Rectangle or Lasso region.
+- On the Infinite tab, choose Entire canvas, Viewport, Layer, Selected objects, Rectangle or Lasso region.
 - Entire canvas exports the whole infinite canvas.
 - Viewport exports the area on screen. It needs Infinite view.
 - Section exports the pages of a section and the canvas objects attached to it.
@@ -42,7 +42,7 @@ Picture PDF for large canvases is off by default. It sits under More options whe
 
 Entire canvas and Section exports leave a blank margin around the content. The margin is 4 percent of the longer side. It is never less than 24 points on each side.
 
-Every page starts selected. In Pages view of a notebook with bookmarks, tap This section to select only the bookmark section that you are in.
+Every page starts selected. In Pages view of a notebook with document layers, tap This layer to select only the layer that you are in.
 
 Hidden layers and hidden sections are left out. Locked content that is visible is included.
 

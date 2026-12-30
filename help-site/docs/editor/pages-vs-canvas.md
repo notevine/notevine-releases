@@ -25,7 +25,7 @@ Infinite canvas view puts every page on one large surface. Use it for brainstorm
 
 1. Choose Open in Infinite Canvas for the notebook.
 2. Move around the surface and zoom in or out.
-3. Pages and sections stay where you placed them on the canvas.
+3. Pages and layers stay where you placed them on the canvas.
 
 The page count next to the zoom level counts pages on screen. A page counts only when a good part of it is visible. Tap the page count to go to a page: drag the slider, or type a page number.
 ![Two sample pages on the infinite canvas.](../help-img/canvas-view.webp)
@@ -55,7 +55,7 @@ Pages can look soft for a moment after a fast zoom.
 
 ## Minimap
 
-The minimap is a small overview of the infinite canvas. It sits directly above the zoom controls. Use Find section or bookmark in the minimap to jump to a section or bookmark.
+The minimap is a small overview of the infinite canvas. It sits directly above the zoom controls. Tap an arrow for the next page that way. Hold it for the farthest.
 
 ![The minimap above the zoom controls on the infinite canvas.](../help-img/minimap.webp)
 
@@ -82,7 +82,7 @@ Each notebook can have 12 saved views. Names can be up to 48 characters. Views s
 ## Limits
 
 - Things placed off a page stay on the canvas when that page is removed.
-- Sections can be moved only in infinite canvas view. See [sections and layers](../editor/sections-layers.md).
+- Document layers can be moved only in infinite canvas view. See [sections and layers](../editor/sections-layers.md).
 
 ## Related topics
 

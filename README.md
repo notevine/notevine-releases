@@ -134,7 +134,7 @@ See your school's Canvas assignments and announcements beside your notes.
 </tr>
 </table>
 
-Also in the app: study tape to cover answers, sticky notes you can write on, links between pages and notebooks, handwriting search, and export to PDF.
+Also in the app: an outline of your layers, chapters and pages, handwriting search, study tape to cover answers, sticky notes you can write on, links between pages and notebooks, and export to PDF.
 
 ## Install
 

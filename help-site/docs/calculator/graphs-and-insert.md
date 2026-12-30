@@ -21,7 +21,7 @@ Put 2D and 3D graphs on a page, then move, zoom and turn them in place. The calc
 
 ![A graph of pulse against minutes on a notebook page, with its formula in the corner.](../help-img/graph-on-page.webp)
 
-To graph handwriting, select a formula with the lasso, then tap Turn into graph. The graph goes beside your writing. Tap **Remove handwriting** in the message if you only want the graph. Fractions, powers and roots work, and you can write a formula on each line. If a formula can't be read, the graph window opens so that you can correct it.
+To graph handwriting, select a formula with the lasso, then tap Turn into graph. The graph goes beside your writing. Tap **Remove handwriting** in the message if you only want the graph. Fractions, powers and roots work, and you can write a formula on each line. If your writing could also mean another formula, a message shows what was read. Tap **Correct** to change it. If a formula can't be read, the graph window opens so that you can correct it.
 
 ## Use a graph on the page
 
@@ -29,7 +29,9 @@ Tap the graph with a finger. With the pen, select it with the lasso, then tap Ex
 
 - Drag to move a 2D graph. Drag to turn a 3D graph.
 - Pinch to zoom.
-- If the formula has letters, tap one and drag its slider. The curve follows.
+- If the formula has letters, tap one and drag its slider. The curve follows. Tap the letter again to type its value.
+- To change what a slider covers, drag the number at either end sideways, or tap it to type. Edit graph also has the step.
+- When you zoom the page out so far that the graph is too small to use, it goes back to being a picture.
 - Drag along a curve to read its values.
 - Reset view goes back to the saved view. A graph on the page does that by itself after three minutes without a touch. After a change, Save view keeps the new one on the page.
 - Float the graph, or open it full screen, to keep it beside your notes.

@@ -12,11 +12,11 @@ Connect shapes with lines that follow them, edit shape points, snap precisely an
 
 ## Connectors
 
-Use Connector for a straight line. Use Elbow connector for a line with bends. Both are in the shape presets.
+Use Connector for a straight line. Use Elbow connector for a line with bends. Tap All shapes in the Shapes options to find both.
 
 ![Shape presets in the toolbar, including connector, elbow connector, arrows and measurement buttons.](../help-img/connectors.webp)
 
-1. Choose Connector or Elbow connector in the shape presets.
+1. Choose Connector or Elbow connector.
 2. Start the drag on one shape.
 3. End the drag on another shape.
 
@@ -26,7 +26,7 @@ Attached connectors follow their shapes when you move, resize or rotate them. Mo
 
 Deleting a shape frees the connector ends attached to it. Moving a connector alone frees each end whose shape did not move with it. Copy and paste keeps connections between shapes that you copy together.
 
-To add arrows, tap the arrows button next to the presets. Choose none, start, end or both.
+To add arrows, tap All shapes while a connector is chosen. Choose none, start, end or both.
 
 To change a dashed or dotted line, select the connector. Then use the line style in the selection menu. This works as it does for other shapes. See [Select](../editor/select/index.md).
 
@@ -54,7 +54,7 @@ When you move a lasso selection, guides also align its edges and center with vis
 
 While you draw or edit a shape, a small label shows its measurements. For a line, the label shows its length and angle. For other shapes, it shows the width and height.
 
-Tap the measurement button to set the labels. It shows a ruler icon with a square. You can set three things:
+In the Shapes options, tap All shapes, the three small shapes, to set the labels. You can set three things:
 
 - The unit: mm, cm, in or pt.
 - The drawing scale.

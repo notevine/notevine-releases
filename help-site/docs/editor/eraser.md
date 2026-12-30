@@ -10,7 +10,7 @@ description: "Erase ink with the Eraser, using whole-stroke or partial erasing."
 Erase ink with the Eraser, using whole-stroke or partial erasing.
 { .nv-summary }
 
-![Callout 1 marks Eraser, 2 marks width and mode, and 3 marks the broom that opens the Clear menu.](../help-img/tool-eraser.webp)
+![Callout 1 marks Eraser, 2 marks width and mode, and 3 marks the bin with lines that opens the Clear menu.](../help-img/tool-eraser.webp)
 
 ## Use it
 
@@ -22,9 +22,11 @@ Erase ink with the Eraser, using whole-stroke or partial erasing.
 
 Tap Eraser again to set its width, and choose Whole or Partial mode.
 
+The eraser grows when you press harder and shrinks under a light touch. The circle shows its size. Turn off Pressure sensitivity there to keep one size.
+
 ## Clear
 
-Tap Clear (the broom) at the end of the eraser options. Choose Clear this page or Clear whole notebook. Undo brings it back. A very large clear asks first, because it cannot be undone.
+Tap Clear (the bin with lines) at the end of the eraser options. Choose Clear this page or Clear whole notebook. Undo brings it back. A very large clear asks first, because it cannot be undone.
 
 ## Undo
 

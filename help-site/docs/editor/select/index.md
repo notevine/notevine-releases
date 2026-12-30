@@ -14,7 +14,9 @@ Select handwriting and objects to move, resize, copy, style or export them.
 
 ## Use it
 
-Choose Select and draw around items. Free draws a lasso, Box selects a rectangle, and Screenshot captures an area. In Simple layout, Screenshot and Export pages sit under the More button in the Select options row. After another tool, Select returns as Free or Box.
+Choose Select and draw around items. Free draws a lasso, Box selects a rectangle, and Screenshot captures an area. In Infinite view, Lasso to export opens Export with the pages you circle.
+
+Tap beside a selection to return to your last tool, or to the pen after Sticky note. Or turn on **Keep lasso on** in Settings.
 
 A lasso selects an item when about 10% is inside the loop. Text selects on any overlap. So does a picture alone. When the loop also catches writing, the picture needs most of its area inside, so you can move only the writing.
 
@@ -28,8 +30,6 @@ Drag inside a selection to move it; alignment guides line it up with objects on 
 
 ## Lasso toolbar
 
-The toolbar fits the selection.
-
 ![The selection toolbar below a lasso, with callouts 1 to 3 on its action groups.](../../help-img/select-lasso-toolbar.webp)
 
 - Callout 1: Cut, Copy, Paste, Send to an assistant, Delete and Duplicate. Paste reads Paste page when the clipboard holds a page.
@@ -41,11 +41,11 @@ The toolbar fits the selection.
 
 ## Resize modes
 
-Tap a resize mode button in the lasso toolbar. One mode is always on.
+Tap a resize mode button in the lasso toolbar.
 
 - Uniform resize keeps proportions.
 - Freeform resize changes width and height separately.
-- Distort moves each corner alone. Corner handles turn square.
+- Distort moves each corner alone.
 
 ## More selection actions
 
